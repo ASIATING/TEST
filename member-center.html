@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>會員中心</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body class="page-body" data-nav="member">
+    <header class="topbar">
+      <a class="topbar__brand" href="member-center.html" aria-label="friDay 會員中心">
+        <span class="topbar__brand-fri">fri</span>
+        <span class="topbar__brand-y">y</span>
+      </a>
+      <nav class="topbar__nav" aria-label="主選單">
+        <a href="#" data-nav-key="home">首頁</a>
+        <a href="#">戲劇館</a>
+        <a href="#">電影</a>
+        <a href="#">動漫</a>
+        <a href="#">兒童</a>
+        <a href="member-center.html" data-nav-key="member">會員中心</a>
+        <a href="#">客服</a>
+      </nav>
+      <div class="topbar__actions">
+        <button class="topbar__search" type="button" aria-label="搜尋">⌕</button>
+        <div class="topbar__user" aria-label="會員資訊">
+          <div class="topbar__avatar"></div>
+          <div class="topbar__meta">
+            <span class="topbar__mail">ting@gmail.com</span>
+            <span class="topbar__plan">我是 VIP 會員</span>
+          </div>
+        </div>
+        <a class="pill-button" href="#">53天 VIP</a>
+        <button
+          class="topbar__menu"
+          type="button"
+          aria-label="開啟選單"
+          aria-expanded="false"
+          data-mobile-menu-toggle
+        >
+          ☰
+        </button>
+      </div>
+    </header>
+
+    <div class="mobile-drawer-backdrop" data-drawer-backdrop></div>
+
+    <div class="shell">
+      <aside class="sidebar" aria-label="會員中心側欄" data-mobile-menu>
+        <section class="sidebar__section">
+          <h2 class="sidebar__title">總覽</h2>
+          <div class="sidebar__list">
+            <a class="sidebar__link is-active" href="member-center.html">
+              <span class="sidebar__dot">◎</span>
+              <span>會員首頁</span>
+            </a>
+          </div>
+        </section>
+
+        <section class="sidebar__section">
+          <h2 class="sidebar__title">個人紀錄</h2>
+          <div class="sidebar__list">
+            <a class="sidebar__link" href="serial-history.html">
+              <span class="sidebar__dot">◌</span>
+              <span>序號兌換紀錄</span>
+            </a>
+            <a class="sidebar__link" href="purchase-history.html">
+              <span class="sidebar__dot">◌</span>
+              <span>消費紀錄</span>
+            </a>
+            <a class="sidebar__link" href="#">
+              <span class="sidebar__dot">◌</span>
+              <span>觀看紀錄</span>
+            </a>
+            <a class="sidebar__link" href="#">
+              <span class="sidebar__dot">◌</span>
+              <span>收藏清單</span>
+            </a>
+          </div>
+        </section>
+
+        <section class="sidebar__section">
+          <h2 class="sidebar__title">活動與方案</h2>
+          <div class="sidebar__list">
+            <a class="sidebar__link" href="bonus-points.html">
+              <span class="sidebar__dot">◌</span>
+              <span>紅利集點說明</span>
+            </a>
+            <a class="sidebar__link" href="#">
+              <span class="sidebar__dot">◌</span>
+              <span>會員權益</span>
+            </a>
+            <a class="sidebar__link" href="#">
+              <span class="sidebar__dot">◌</span>
+              <span>方案說明</span>
+            </a>
+          </div>
+        </section>
+
+        <section class="sidebar__section">
+          <h2 class="sidebar__title">設定</h2>
+          <div class="sidebar__list">
+            <a class="sidebar__link" href="#">
+              <span class="sidebar__dot">◌</span>
+              <span>通知偏好</span>
+            </a>
+            <a class="sidebar__link" href="#">
+              <span class="sidebar__dot">◌</span>
+              <span>帳號設定</span>
+            </a>
+            <a class="sidebar__link" href="#">
+              <span class="sidebar__dot">◌</span>
+              <span>裝置管理</span>
+              <span class="sidebar__hint">new</span>
+            </a>
+            <a class="sidebar__link" href="#">
+              <span class="sidebar__dot">◌</span>
+              <span>登出</span>
+            </a>
+          </div>
+        </section>
+      </aside>
+
+      <main class="content">
+        <div class="breadcrumb">friDay影音 / 會員中心</div>
+
+        <section class="member-overview panel panel--soft">
+          <div class="member-card">
+            <div class="member-card__avatar" aria-hidden="true"></div>
+            <div class="member-card__text">
+              <p class="member-card__email">
+                <span>fr****gntb@gmail.com</span>
+                <span class="member-card__tag">已認證</span>
+              </p>
+              <p class="member-card__note">
+                片庫提醒、活動消息、看片優惠通知，都會寄送到這個信箱。
+              </p>
+            </div>
+          </div>
+
+          <div class="member-actions">
+            <div class="member-stats" aria-label="會員統計">
+              <div class="member-stat">
+                <span class="member-stat__value">99+</span>
+                <span class="member-stat__label">可折抵點數</span>
+              </div>
+              <div class="member-stat">
+                <span class="member-stat__value">99+</span>
+                <span class="member-stat__label">看片券</span>
+              </div>
+              <div class="member-stat">
+                <span class="member-stat__value">99+</span>
+                <span class="member-stat__label">序號兌換</span>
+              </div>
+            </div>
+            <a class="pill-button" href="bonus-points.html">立即簽到</a>
+            <a class="outline-button" href="#">會員權益</a>
+          </div>
+        </section>
+
+        <section class="section">
+          <h2 class="section__heading">
+            <span>觀看紀錄</span>
+            <span class="section__arrow">›</span>
+          </h2>
+          <div class="watch-grid">
+            <article class="watch-card">
+              <div class="watch-card__image">
+                <img src="assets/placeholder-media.svg" alt="影片預覽" />
+                <div class="watch-card__play" aria-hidden="true"></div>
+                <div class="watch-card__progress" style="--progress: 78%"></div>
+              </div>
+              <p class="watch-card__title">少年吔，安啦！年度強檔重映版</p>
+              <p class="watch-card__meta">剩餘 23 分鐘</p>
+            </article>
+            <article class="watch-card">
+              <div class="watch-card__image">
+                <img src="assets/placeholder-media.svg" alt="影片預覽" />
+                <div class="watch-card__play" aria-hidden="true"></div>
+                <div class="watch-card__progress" style="--progress: 62%"></div>
+              </div>
+              <p class="watch-card__title">從前從前，有個好萊塢導演版</p>
+              <p class="watch-card__meta">剩餘 47 分鐘</p>
+            </article>
+            <article class="watch-card">
+              <div class="watch-card__image">
+                <img src="assets/placeholder-media.svg" alt="影片預覽" />
+                <div class="watch-card__play" aria-hidden="true"></div>
+                <div class="watch-card__progress" style="--progress: 44%"></div>
+              </div>
+              <p class="watch-card__title">極地守護犬 4K 修復版</p>
+              <p class="watch-card__meta">剩餘 66 分鐘</p>
+            </article>
+            <article class="watch-card">
+              <div class="watch-card__image">
+                <img src="assets/placeholder-media.svg" alt="影片預覽" />
+                <div class="watch-card__play" aria-hidden="true"></div>
+                <div class="watch-card__progress" style="--progress: 85%"></div>
+              </div>
+              <p class="watch-card__title">惡靈古堡首部曲：拉昆市</p>
+              <p class="watch-card__meta">剩餘 12 分鐘</p>
+            </article>
+          </div>
+        </section>
+
+        <section class="section">
+          <h2 class="section__heading">快捷功能</h2>
+          <div class="quick-grid">
+            <article class="quick-card">
+              <div class="quick-card__icon">○</div>
+              <div>
+                <p class="quick-card__title">遠傳幣總覽</p>
+                <p class="quick-card__desc">紅利折抵與明細查詢</p>
+              </div>
+            </article>
+            <article class="quick-card">
+              <div class="quick-card__icon">🔖</div>
+              <div>
+                <p class="quick-card__title">序號兌換</p>
+                <p class="quick-card__desc">看片券與折價券兌換</p>
+              </div>
+            </article>
+            <article class="quick-card">
+              <div class="quick-card__icon">🔔</div>
+              <div>
+                <p class="quick-card__title">看片提醒</p>
+                <p class="quick-card__desc">開播通知與到期提醒</p>
+              </div>
+            </article>
+            <article class="quick-card">
+              <div class="quick-card__icon">？</div>
+              <div>
+                <p class="quick-card__title">常見問題</p>
+                <p class="quick-card__desc">帳務與播放疑難排解</p>
+              </div>
+            </article>
+            <article class="quick-card">
+              <div class="quick-card__icon">▣</div>
+              <div>
+                <p class="quick-card__title">付款帳號</p>
+                <p class="quick-card__desc">信用卡與自動續扣管理</p>
+              </div>
+            </article>
+            <article class="quick-card">
+              <div class="quick-card__icon">↺</div>
+              <div>
+                <p class="quick-card__title">播放紀錄</p>
+                <p class="quick-card__desc">看片時間與進度同步</p>
+              </div>
+            </article>
+            <article class="quick-card">
+              <div class="quick-card__icon">☁</div>
+              <div>
+                <p class="quick-card__title">裝置綁定</p>
+                <p class="quick-card__desc">登入設備與安全檢視</p>
+              </div>
+            </article>
+            <article class="quick-card">
+              <div class="quick-card__icon">▦</div>
+              <div>
+                <p class="quick-card__title">消息中心</p>
+                <p class="quick-card__desc">活動通知與會員公告</p>
+              </div>
+            </article>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <footer class="site-footer">
+      <div class="site-footer__wrap">
+        <div class="site-footer__links">
+          <a href="#">關於服務</a>
+          <a href="#">序號兌換</a>
+          <a href="#">方案說明</a>
+          <a href="#">常見問題</a>
+          <a href="#">會員服務條款</a>
+          <a href="#">隱私條款</a>
+          <a href="#">下載 APP</a>
+        </div>
+        <div class="site-footer__divider"></div>
+        <div class="site-footer__social" aria-label="社群連結">
+          <span>Follow us</span>
+          <span class="site-footer__social-badge">f</span>
+          <span class="site-footer__social-badge">ig</span>
+          <span class="site-footer__social-badge">yt</span>
+          <span class="site-footer__social-badge">in</span>
+        </div>
+        <div class="site-footer__divider"></div>
+        <div class="site-footer__meta">
+          <span>本頁為依據 Pencil 設計稿完成的靜態切版示意，保留後續串接正式資料與素材的空間。</span>
+          <span>Copyright © friDay 影音</span>
+        </div>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
