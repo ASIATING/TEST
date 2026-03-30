@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>裝置管理</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="stylesheet" href="device-management.css" />
+  </head>
+  <body class="site-body" data-page="device-management">
+    <header class="topbar">
+      <div class="topbar__group">
+        <button class="topbar__menu" type="button" aria-label="開啟選單" aria-expanded="false" data-menu-toggle>☰</button>
+        <a class="brand" href="member-center.html"><span class="brand__fri">fri</span><span class="brand__day">y</span></a>
+        <nav class="topbar__links" aria-label="主要導覽">
+          <a class="topbar__link" href="#">影劇</a>
+          <a class="topbar__link" href="#">直播</a>
+          <a class="topbar__link" href="#">方案</a>
+          <a class="topbar__link" href="#">免費序號</a>
+          <a class="topbar__link is-active" href="member-center.html">會員中心</a>
+        </nav>
+      </div>
+      <div class="topbar__actions">
+        <a class="topbar__pill" href="bonus-points.html">P 幣 8295</a>
+        <a class="topbar__cta" href="my-account-plan.html">立即開通</a>
+      </div>
+    </header>
+
+    <div class="mobile-backdrop" data-menu-backdrop></div>
+
+    <div class="workspace">
+      <aside class="sidebar" data-menu></aside>
+
+      <main class="main">
+        <div class="page-head">
+          <div class="page-head__row">
+            <div><h1 class="page-title">裝置管理</h1></div>
+          </div>
+        </div>
+
+        <section class="device-grid-shell" aria-label="裝置列表">
+          <article class="device-card-compact">
+            <div class="device-card-compact__meta">
+              <div class="device-card-compact__icon">TV</div>
+              <div>
+                <div class="device-card-compact__name">LG TV</div>
+                <div class="device-card-compact__time">上次登入時間：2023/12/22 22:25</div>
+              </div>
+            </div>
+            <button class="device-card-compact__button" type="button">取消</button>
+          </article>
+          <article class="device-card-compact">
+            <div class="device-card-compact__meta">
+              <div class="device-card-compact__icon">MOB</div>
+              <div>
+                <div class="device-card-compact__name">Samsung Galaxy Grand Prime Value Edition...</div>
+                <div class="device-card-compact__time">上次登入時間：2023/12/22 22:25</div>
+              </div>
+            </div>
+            <button class="device-card-compact__button" type="button">取消</button>
+          </article>
+          <article class="device-card-compact">
+            <div class="device-card-compact__meta">
+              <div class="device-card-compact__icon">WEB</div>
+              <div>
+                <div class="device-card-compact__name">PC Desktop</div>
+                <div class="device-card-compact__time">上次登入時間：2023/12/22 22:25</div>
+              </div>
+            </div>
+            <button class="device-card-compact__button device-card-compact__button--status" type="button">目前裝置</button>
+          </article>
+          <article class="device-card-compact">
+            <div class="device-card-compact__meta">
+              <div class="device-card-compact__icon">TAB</div>
+              <div>
+                <div class="device-card-compact__name">iPad</div>
+                <div class="device-card-compact__time">上次登入時間：2023/12/22 22:25</div>
+              </div>
+            </div>
+            <button class="device-card-compact__button" type="button">取消</button>
+          </article>
+          <article class="device-card-compact">
+            <div class="device-card-compact__meta">
+              <div class="device-card-compact__icon">LAP</div>
+              <div>
+                <div class="device-card-compact__name">Macbook Pro</div>
+                <div class="device-card-compact__time">上次登入時間：2023/12/22 22:25</div>
+              </div>
+            </div>
+            <button class="device-card-compact__button" type="button">取消</button>
+          </article>
+        </section>
+      </main>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>

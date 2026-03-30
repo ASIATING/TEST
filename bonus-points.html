@@ -6,40 +6,22 @@
     <title>紅利集點說明</title>
     <link rel="stylesheet" href="styles.css" />
   </head>
-  <body class="page-body" data-nav="member">
+  <body class="page-body" data-page="bonus-points">
     <header class="topbar">
       <a class="topbar__brand" href="member-center.html" aria-label="friDay 會員中心">
-        <span class="topbar__brand-fri">fri</span>
-        <span class="topbar__brand-y">y</span>
+        <span class="topbar__brand-fri">fri</span><span class="topbar__brand-y">y</span>
       </a>
-      <nav class="topbar__nav" aria-label="主選單">
-        <a href="#" data-nav-key="home">首頁</a>
-        <a href="#">戲劇館</a>
-        <a href="#">電影</a>
-        <a href="#">動漫</a>
-        <a href="#">兒童</a>
-        <a href="member-center.html" data-nav-key="member">會員中心</a>
-        <a href="#">客服</a>
+      <nav class="topbar__nav" aria-label="主導覽">
+        <a href="#">首頁</a><a href="#">電影</a><a href="#">戲劇</a><a href="#">動漫</a><a href="#">綜藝</a><a href="member-center.html" data-nav-key="member">會員中心</a><a href="#">下載 APP</a>
       </nav>
       <div class="topbar__actions">
         <button class="topbar__search" type="button" aria-label="搜尋">⌕</button>
-        <div class="topbar__user" aria-label="會員資訊">
+        <div class="topbar__user">
           <div class="topbar__avatar"></div>
-          <div class="topbar__meta">
-            <span class="topbar__mail">ting@gmail.com</span>
-            <span class="topbar__plan">我是 VIP 會員</span>
-          </div>
+          <div class="topbar__meta"><span class="topbar__mail">ting@gmail.com</span><span class="topbar__plan">白金會員</span></div>
         </div>
-        <a class="pill-button" href="#">53天 VIP</a>
-        <button
-          class="topbar__menu"
-          type="button"
-          aria-label="開啟選單"
-          aria-expanded="false"
-          data-mobile-menu-toggle
-        >
-          ☰
-        </button>
+        <a class="pill-button" href="refer-friends.html">推薦好友</a>
+        <button class="topbar__menu" type="button" aria-label="開啟選單" aria-expanded="false" data-mobile-menu-toggle>☰</button>
       </div>
     </header>
 
@@ -48,44 +30,15 @@
     <div class="shell">
       <aside class="sidebar" aria-label="會員中心側欄" data-mobile-menu>
         <section class="sidebar__section">
-          <h2 class="sidebar__title">總覽</h2>
+          <h2 class="sidebar__title">會員中心</h2>
           <div class="sidebar__list">
-            <a class="sidebar__link" href="member-center.html">
-              <span class="sidebar__dot">◎</span>
-              <span>會員首頁</span>
-            </a>
-          </div>
-        </section>
-
-        <section class="sidebar__section">
-          <h2 class="sidebar__title">個人紀錄</h2>
-          <div class="sidebar__list">
-            <a class="sidebar__link" href="serial-history.html">
-              <span class="sidebar__dot">◌</span>
-              <span>序號兌換紀錄</span>
-            </a>
-            <a class="sidebar__link" href="purchase-history.html">
-              <span class="sidebar__dot">◌</span>
-              <span>消費紀錄</span>
-            </a>
-          </div>
-        </section>
-
-        <section class="sidebar__section">
-          <h2 class="sidebar__title">活動與方案</h2>
-          <div class="sidebar__list">
-            <a class="sidebar__link is-active" href="bonus-points.html">
-              <span class="sidebar__dot">◌</span>
-              <span>紅利集點說明</span>
-            </a>
-            <a class="sidebar__link" href="#">
-              <span class="sidebar__dot">◌</span>
-              <span>會員權益</span>
-            </a>
-            <a class="sidebar__link" href="#">
-              <span class="sidebar__dot">◌</span>
-              <span>方案說明</span>
-            </a>
+            <a class="sidebar__link" href="member-center.html" data-page-link="member-center"><span class="sidebar__dot"></span><span>會員總覽</span></a>
+            <a class="sidebar__link" href="purchase-history.html" data-page-link="purchase-history"><span class="sidebar__dot"></span><span>消費紀錄</span></a>
+            <a class="sidebar__link" href="serial-history.html" data-page-link="serial-history"><span class="sidebar__dot"></span><span>序號兌換紀錄</span></a>
+            <a class="sidebar__link" href="bonus-points.html" data-page-link="bonus-points"><span class="sidebar__dot"></span><span>紅利集點說明</span></a>
+            <a class="sidebar__link" href="my-account-plan.html" data-page-link="my-account-plan"><span class="sidebar__dot"></span><span>我的帳號與方案</span></a>
+            <a class="sidebar__link" href="refer-friends.html" data-page-link="refer-friends"><span class="sidebar__dot"></span><span>推薦好友</span></a>
+            <a class="sidebar__link" href="device-management.html" data-page-link="device-management"><span class="sidebar__dot"></span><span>裝置管理</span></a>
           </div>
         </section>
       </aside>
@@ -99,156 +52,130 @@
           </div>
         </header>
 
-        <div class="tab-switch" role="tablist" aria-label="紅利集點頁籤">
-          <button class="tab-switch__button is-active" type="button" data-tab-group="bonus" data-tab-target="bonus-activity" aria-selected="true">集點活動</button>
-          <button class="tab-switch__button" type="button" data-tab-group="bonus" data-tab-target="bonus-explain" aria-selected="false">集點說明</button>
-        </div>
-
-        <section class="list-panel" data-tab-panel-group="bonus" data-tab-panel="bonus-activity">
-          <div class="reward-list">
-            <article class="reward-card">
-              <div class="reward-card__media"><img src="assets/reward-banner.svg" alt="活動視覺" /></div>
-              <div class="reward-card__content">
-                <p class="reward-card__date">2023/08/01 00:00 - 2023/08/31 23:59</p>
-                <h2 class="reward-card__title">每日簽到送點數</h2>
-                <p class="reward-card__desc">每日登入並完成簽到即可獲得 5 點，連續 7 天再加送看片券。完成簽到後可立即於會員中心查看累積點數。</p>
-              </div>
-              <div class="reward-card__actions">
-                <button class="pill-button" type="button" data-modal-target="sign-success-modal">立即簽到</button>
-                <button class="ghost-button" type="button" data-modal-target="activity-detail-modal">查看詳情</button>
-              </div>
-            </article>
-
-            <article class="reward-card">
-              <div class="reward-card__media"><img src="assets/reward-banner.svg" alt="活動視覺" /></div>
-              <div class="reward-card__content">
-                <p class="reward-card__date">2023/08/10 00:00 - 2023/09/10 23:59</p>
-                <h2 class="reward-card__title">2023 夏日追劇祭</h2>
-                <p class="reward-card__desc">指定戲劇任務看片滿 30 分鐘，即可獲得加碼點數。完成系列任務可累積雙倍回饋。</p>
-              </div>
-              <div class="reward-card__actions">
-                <button class="ghost-button" type="button" data-modal-target="activity-detail-modal">立即查看</button>
-              </div>
-            </article>
-
-            <article class="reward-card">
-              <div class="reward-card__media"><img src="assets/reward-banner.svg" alt="活動視覺" /></div>
-              <div class="reward-card__content">
-                <p class="reward-card__date">2023/09/01 00:00 - 2023/09/30 23:59</p>
-                <h2 class="reward-card__title">新手任務 月月賺</h2>
-                <p class="reward-card__desc">完成首購、收藏片單、開啟到期提醒等任務，即可陸續獲得看片點數與折價券獎勵。</p>
-              </div>
-              <div class="reward-card__actions">
-                <button class="ghost-button" type="button" data-modal-target="activity-detail-modal">立即查看</button>
-              </div>
-            </article>
-          </div>
-
-          <section class="section">
-            <h2 class="section__heading">集點說明</h2>
-            <div class="info-grid">
-              <article class="info-card">
-                <div class="info-card__image"><img src="assets/placeholder-media.svg" alt="集點說明圖示" /></div>
-                <h3 class="info-card__title">集點</h3>
-                <p class="info-card__desc">付費會員只要完成指定看片任務，就可累積紅利點數，用於後續活動折抵與兌換。</p>
+        <section class="bonus-layout">
+          <div>
+            <h2 class="section-rule">集點活動</h2>
+            <div class="bonus-list">
+              <article class="bonus-row">
+                <div class="ghost-thumb bonus-row__thumb"></div>
+                <div>
+                  <h3 class="bonus-row__title">每日簽到送點</h3>
+                  <p class="bonus-row__desc">即日起，每天到 friDay影音 APP 完成簽到，就可以領 5 點；天天來打卡，天天領點數。</p>
+                </div>
+                <div class="bonus-row__date">2022/02/09-2022/06/30</div>
+                <div class="bonus-row__actions">
+                  <button class="pill-button" type="button" data-modal-target="sign-success-modal">立即簽到</button>
+                  <button class="outline-button" type="button" data-modal-target="activity-detail-modal">活動詳情</button>
+                </div>
               </article>
-              <article class="info-card">
-                <div class="info-card__image"><img src="assets/placeholder-media.svg" alt="點數用途圖示" /></div>
-                <h3 class="info-card__title">兌換</h3>
-                <p class="info-card__desc">點數可兌換看片券、折價券與限定活動資格。部分任務需於指定期間內完成才會計入。</p>
+
+              <article class="bonus-row">
+                <div class="ghost-thumb bonus-row__thumb"></div>
+                <div>
+                  <h3 class="bonus-row__title">2026生日禮</h3>
+                  <p class="bonus-row__desc">friDay影音有賞會員獨享生日禮，當月生日可獲點數 150 點，生日贈點將於當月 1 號發放。</p>
+                </div>
+                <div class="bonus-row__date">2022/02/09-2022/06/30</div>
+                <div class="bonus-row__actions">
+                  <button class="outline-button" type="button" data-modal-target="activity-detail-modal">活動詳情</button>
+                </div>
               </article>
-              <article class="info-card">
-                <div class="info-card__image"><img src="assets/placeholder-media.svg" alt="活動提醒圖示" /></div>
-                <h3 class="info-card__title">額外加碼</h3>
-                <p class="info-card__desc">完成系列任務、連續簽到或期間限定活動，有機會獲得更多點數與專屬福利。</p>
+
+              <article class="bonus-row">
+                <div class="ghost-thumb bonus-row__thumb"></div>
+                <div>
+                  <h3 class="bonus-row__title">每週看片獎勵</h3>
+                  <p class="bonus-row__desc">每 1 週觀看滿 5 部、連續第 2 週再看滿 10 部、連續第 3 週看滿 15 部，以此類推，週週都能獲得額外點數。</p>
+                </div>
+                <div class="bonus-row__date">2022/02/09-2022/06/30</div>
+                <div class="bonus-row__actions">
+                  <button class="outline-button" type="button" data-modal-target="activity-detail-modal">活動詳情</button>
+                </div>
+              </article>
+
+              <article class="bonus-row">
+                <div class="ghost-thumb bonus-row__thumb"></div>
+                <div>
+                  <h3 class="bonus-row__title">【新手任務】見面禮</h3>
+                  <p class="bonus-row__desc">【新手任務】見面禮，完成任務即可獲贈 50 點，好友一併領取體驗 1 次。</p>
+                </div>
+                <div class="bonus-row__date">2022/02/09-2022/06/30</div>
+                <div class="bonus-row__actions">
+                  <button class="pill-button" type="button">前往任務</button>
+                  <button class="outline-button" type="button" data-modal-target="activity-detail-modal">活動詳情</button>
+                </div>
+              </article>
+
+              <article class="bonus-row">
+                <div class="ghost-thumb bonus-row__thumb"></div>
+                <div>
+                  <h3 class="bonus-row__title">【新手任務】首看禮</h3>
+                  <p class="bonus-row__desc">單日連續觀看任一部指定片超過 30 分鐘，即可獲點 50 點；活動影片含《Running Man》、《三十而已》、《浪漫醫生金師傅2》。</p>
+                </div>
+                <div class="bonus-row__date">2022/02/09-2022/06/30</div>
+                <div class="bonus-row__actions">
+                  <button class="pill-button" type="button">前往任務</button>
+                  <button class="outline-button" type="button" data-modal-target="activity-detail-modal">活動詳情</button>
+                </div>
               </article>
             </div>
-          </section>
+          </div>
 
-          <div class="section callout">
-            <p class="callout__text">付費會員只要完成 friDay 影音指定的看片任務，就可以累積紅利點數。立刻看看有哪些集點活動吧。</p>
-            <button class="pill-button" type="button" data-modal-target="sign-success-modal">立即簽到</button>
+          <div>
+            <h2 class="section-rule">集點說明</h2>
+            <div class="bonus-info-grid">
+              <article class="bonus-info-item">
+                <div class="ghost-thumb"></div>
+                <h3 class="bonus-info-item__title">集點</h3>
+                <p class="bonus-info-item__text">付費會員只要完成 friDay影音指定的看片任務，就可以累積紅利點數，立刻看看有哪些集點活動吧。</p>
+              </article>
+              <article class="bonus-info-item">
+                <div class="ghost-thumb"></div>
+                <h3 class="bonus-info-item__title">兌換</h3>
+                <p class="bonus-info-item__text">紅利點數可兌換電影單片，趕快下載 APP，到紅利點數兌換區看看有哪些點數好禮。</p>
+              </article>
+              <article class="bonus-info-item">
+                <div class="ghost-thumb"></div>
+                <h3 class="bonus-info-item__title">點數有效期限</h3>
+                <p class="bonus-info-item__text">當年度取得的點數，可使用至次年 12/31 23:59 止，逾期點數皆將失效。例如：2017 年所累計之點數皆可使用至 2018/12/31。</p>
+              </article>
+            </div>
+
+            <div class="bonus-download">
+              <div class="bonus-download__text">如欲查詢與兌換點數商品，請至 friDay影音 APP 紅利點數專區操作</div>
+              <a class="pill-button" href="#">立即下載APP</a>
+            </div>
           </div>
         </section>
 
-        <section class="explain-panel" data-tab-panel-group="bonus" data-tab-panel="bonus-explain" hidden>
-          <article class="panel explain-card">
-            <h2 class="explain-card__title">如何累積點數</h2>
-            <p class="explain-card__body">登入會員中心後，完成活動頁面指定的看片任務、每日簽到或會員專屬互動，即可累積對應點數。實際點數依活動公告為準。</p>
-          </article>
-          <article class="panel explain-card">
-            <h2 class="explain-card__title">點數使用限制</h2>
-            <p class="explain-card__body">點數不得兌換現金，亦不可與其他非指定折扣同時併用。逾期未使用或活動中止時，點數可能依規範歸零或停止累積。</p>
-          </article>
-          <article class="panel explain-card">
-            <h2 class="explain-card__title">任務完成判定</h2>
-            <p class="explain-card__body">觀看任務通常以播放達指定分鐘數為條件，若中途離開或裝置離線，系統可能延後同步。建議返回會員中心確認任務狀態。</p>
-          </article>
-        </section>
+        <footer class="footer">
+          <div class="footer__links">
+            <a href="#">關於服務</a><a href="#">方案說明</a><a href="#">常見問題</a><a href="#">會員服務條款</a><a href="#">隱私條款</a><a href="#">著作權保護</a><a href="#">異業合作</a><a href="#">影片許願池</a><a href="#">下載 APP</a>
+          </div>
+          <div class="footer__copy">Copyright © 2026 friDay影音. All rights reserved.</div>
+        </footer>
       </main>
     </div>
 
-    <footer class="site-footer">
-      <div class="site-footer__wrap">
-        <div class="site-footer__links">
-          <a href="#">關於服務</a>
-          <a href="#">序號兌換</a>
-          <a href="#">方案說明</a>
-          <a href="#">常見問題</a>
-          <a href="#">會員服務條款</a>
-          <a href="#">隱私條款</a>
-          <a href="#">下載 APP</a>
-        </div>
-        <div class="site-footer__divider"></div>
-        <div class="site-footer__social">
-          <span>Follow us</span>
-          <span class="site-footer__social-badge">f</span>
-          <span class="site-footer__social-badge">ig</span>
-          <span class="site-footer__social-badge">yt</span>
-          <span class="site-footer__social-badge">in</span>
-        </div>
-        <div class="site-footer__divider"></div>
-        <div class="site-footer__meta">
-          <span>本頁為依據 Pencil 設計稿完成的靜態切版示意，保留後續串接正式資料與素材的空間。</span>
-          <span>Copyright © friDay 影音</span>
-        </div>
-      </div>
-    </footer>
-
-    <div class="modal" id="activity-detail-modal" aria-hidden="true">
-      <div class="modal__dialog modal__dialog--narrow">
-        <div class="modal__body">
-          <button class="modal__close" type="button" data-modal-close="activity-detail-modal" aria-label="關閉">×</button>
-          <div class="modal__image">
-            <img src="assets/reward-banner.svg" alt="活動主視覺" />
-          </div>
-          <div class="modal__scroll">
-            <h2 class="modal__scroll-title">【新手任務】首看禮</h2>
-            <p class="modal__scroll-copy">活動期間：2023/08/01 - 2023/08/31
-
-觀看指定劇集任一新片達 30 分鐘，即可獲得 50 點。
-連續完成 3 天任務，再加碼贈送 1 張看片券。
-
-活動說明：
-1. 僅限 friDay 影音會員參加。
-2. 任務完成後系統可能於 1 小時內同步。
-3. 點數與看片券將匯入會員中心，可於「消費紀錄」與「序號兌換紀錄」中查看使用情形。</p>
-          </div>
-          <div class="modal__footer">
-            <button class="outline-button" type="button" data-modal-close="activity-detail-modal">之後再說</button>
-            <button class="pill-button" type="button" data-modal-target="sign-success-modal">前往任務</button>
-          </div>
+    <div class="modal" id="activity-detail-modal" aria-hidden="true" role="dialog" aria-modal="true">
+      <div class="modal__dialog">
+        <button class="modal__close" type="button" aria-label="關閉" data-modal-close="activity-detail-modal">✕</button>
+        <h2 class="modal__title">活動詳情</h2>
+        <p class="modal__text">friDay影音紅利點數活動依不同任務提供點數回饋，完成任務後點數將於系統排程時間內入帳。詳細資格條件、活動影片與加碼規則請依當期活動公告為準。</p>
+        <div class="modal__actions">
+          <button class="pill-button" type="button" data-modal-close="activity-detail-modal">我知道了</button>
         </div>
       </div>
     </div>
 
-    <div class="modal" id="sign-success-modal" aria-hidden="true">
-      <div class="modal__dialog modal__dialog--tiny">
-        <div class="modal__body success-card">
-          <button class="modal__close" type="button" data-modal-close="sign-success-modal" aria-label="關閉">×</button>
-          <img class="success-card__logo" src="assets/sign-success.svg" alt="簽到成功圖示" />
-          <h2 class="success-card__title">簽到成功</h2>
-          <button class="pill-button" type="button" data-modal-close="sign-success-modal">我知道了</button>
+    <div class="modal" id="sign-success-modal" aria-hidden="true" role="dialog" aria-modal="true">
+      <div class="modal__dialog modal__dialog--sm">
+        <button class="modal__close" type="button" aria-label="關閉" data-modal-close="sign-success-modal">✕</button>
+        <img src="assets/sign-success.svg" alt="簽到成功" style="width: 140px; margin: 18px auto 0" />
+        <h2 class="modal__title" style="text-align: center">簽到成功</h2>
+        <p class="modal__text" style="text-align: center">今日紅利點數已入帳，快繼續看片累積更多回饋。</p>
+        <div class="modal__actions" style="justify-content: center">
+          <button class="pill-button" type="button" data-modal-close="sign-success-modal">完成</button>
         </div>
       </div>
     </div>

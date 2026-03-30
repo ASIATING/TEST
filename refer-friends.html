@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>推薦好友</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body class="page-body" data-page="refer-friends">
+    <header class="topbar">
+      <a class="topbar__brand" href="member-center.html" aria-label="friDay 會員中心">
+        <span class="topbar__brand-fri">fri</span><span class="topbar__brand-y">y</span>
+      </a>
+      <nav class="topbar__nav" aria-label="主導覽">
+        <a href="#">首頁</a><a href="#">電影</a><a href="#">戲劇</a><a href="#">動漫</a><a href="#">綜藝</a><a href="member-center.html" data-nav-key="member">會員中心</a><a href="#">下載 APP</a>
+      </nav>
+      <div class="topbar__actions">
+        <button class="topbar__search" type="button" aria-label="搜尋">⌕</button>
+        <div class="topbar__user">
+          <div class="topbar__avatar"></div>
+          <div class="topbar__meta"><span class="topbar__mail">ting@gmail.com</span><span class="topbar__plan">白金會員</span></div>
+        </div>
+        <button class="pill-button" type="button" data-modal-target="share-modal">立即邀請好友</button>
+        <button class="topbar__menu" type="button" aria-label="開啟選單" aria-expanded="false" data-mobile-menu-toggle>☰</button>
+      </div>
+    </header>
+
+    <div class="mobile-drawer-backdrop" data-drawer-backdrop></div>
+
+    <div class="shell">
+      <aside class="sidebar" aria-label="會員中心側欄" data-mobile-menu>
+        <section class="sidebar__section">
+          <h2 class="sidebar__title">會員中心</h2>
+          <div class="sidebar__list">
+            <a class="sidebar__link" href="member-center.html" data-page-link="member-center"><span class="sidebar__dot"></span><span>會員總覽</span></a>
+            <a class="sidebar__link" href="purchase-history.html" data-page-link="purchase-history"><span class="sidebar__dot"></span><span>消費紀錄</span></a>
+            <a class="sidebar__link" href="serial-history.html" data-page-link="serial-history"><span class="sidebar__dot"></span><span>序號兌換紀錄</span></a>
+            <a class="sidebar__link" href="bonus-points.html" data-page-link="bonus-points"><span class="sidebar__dot"></span><span>紅利集點說明</span></a>
+            <a class="sidebar__link" href="my-account-plan.html" data-page-link="my-account-plan"><span class="sidebar__dot"></span><span>我的帳號與方案</span></a>
+            <a class="sidebar__link" href="refer-friends.html" data-page-link="refer-friends"><span class="sidebar__dot"></span><span>推薦好友</span></a>
+            <a class="sidebar__link" href="device-management.html" data-page-link="device-management"><span class="sidebar__dot"></span><span>裝置管理</span></a>
+          </div>
+        </section>
+      </aside>
+
+      <main class="content">
+        <div class="breadcrumb">friDay影音 / 會員中心 / 推薦好友</div>
+
+        <header class="page-header">
+          <div>
+            <h1 class="page-title">推薦好友</h1>
+          </div>
+        </header>
+
+        <section class="referral-page">
+          <div class="referral-hero-layout">
+            <div class="referral-main-column">
+              <article class="referral-code-card">
+                <div class="ghost-thumb referral-code-card__banner"></div>
+                <div class="referral-code-card__body">
+                  <div class="referral-code-card__label">您的推薦碼</div>
+                  <div class="referral-code-box">
+                    <span class="referral-code-box__value" id="referral-code">a1s2d3f4g5</span>
+                    <button
+                      class="referral-copy-button"
+                      type="button"
+                      aria-label="複製推薦碼"
+                      data-copy-target="referral-code"
+                      data-copy-feedback="copy-success-modal"
+                    >
+                      ⧉
+                    </button>
+                  </div>
+                  <button class="pill-button referral-invite-button" type="button" data-modal-target="share-modal">立即邀請好友</button>
+                </div>
+              </article>
+
+              <div class="referral-detail-stack">
+                <div class="referral-offer">
+                  <h2 class="referral-offer__title">friDay影音送您免費體驗天數</h2>
+                  <p class="referral-offer__text">邀請好友使用您的推薦碼於 friDay影音官網購買任一方案，即可獲得優惠！</p>
+                </div>
+
+                <article class="referral-highlight">
+                  <h3 class="referral-highlight__title">您可獲得</h3>
+                  <p class="referral-highlight__text">每成功推薦 1 名朋友，送 2 張單片券，推薦越多拿越多，回饋無上限！</p>
+                </article>
+
+                <article class="referral-highlight">
+                  <h3 class="referral-highlight__title">您的朋友可獲得</h3>
+                  <p class="referral-highlight__text">20 天免費體驗天數！(每帳號限領 1 次)</p>
+                </article>
+
+                <a class="referral-link" href="#">想了解更多？前往常見問答</a>
+              </div>
+            </div>
+          </div>
+
+          <article class="referral-summary">
+            <div class="referral-summary__text">您目前已成功邀請 209 位好友｜獲得單片券 209 張＋999 天體驗天數優惠</div>
+            <div class="referral-summary__metric">
+              <span class="referral-summary__value">10</span>
+              <span class="referral-summary__unit">天</span>
+              <span class="referral-summary__money">= 金額：67 元</span>
+            </div>
+          </article>
+        </section>
+
+        <footer class="footer">
+          <div class="footer__links">
+            <a href="#">關於服務</a><a href="#">方案說明</a><a href="#">常見問題</a><a href="#">會員服務條款</a><a href="#">隱私條款</a><a href="#">著作權保護</a><a href="#">異業合作</a><a href="#">影片許願池</a><a href="#">下載 APP</a>
+          </div>
+          <div class="footer__copy">Copyright © 2026 friDay影音. All rights reserved.</div>
+        </footer>
+      </main>
+    </div>
+
+    <div class="modal" id="share-modal" aria-hidden="true" role="dialog" aria-modal="true">
+      <div class="modal__dialog modal__dialog--md">
+        <button class="modal__close" type="button" aria-label="關閉" data-modal-close="share-modal">✕</button>
+        <h2 class="modal__title">分享邀請碼</h2>
+        <p class="modal__text">分享至你常用的平台，也可以直接複製推薦碼傳給好友。</p>
+        <div class="modal__share">
+          <div class="share-item"><span class="share-item__icon">L</span><span>LINE</span></div>
+          <div class="share-item"><span class="share-item__icon">M</span><span>Messenger</span></div>
+          <div class="share-item"><span class="share-item__icon">I</span><span>Instagram</span></div>
+          <div class="share-item"><span class="share-item__icon">T</span><span>Threads</span></div>
+          <div class="share-item"><span class="share-item__icon">TG</span><span>Telegram</span></div>
+        </div>
+        <div class="modal__actions">
+          <button class="outline-button" type="button" data-copy-target="referral-code" data-copy-feedback="copy-success-modal">複製</button>
+          <button class="pill-button" type="button" data-modal-close="share-modal">完成</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="modal" id="copy-success-modal" aria-hidden="true" role="dialog" aria-modal="true">
+      <div class="modal__dialog modal__dialog--sm">
+        <button class="modal__close" type="button" aria-label="關閉" data-modal-close="copy-success-modal">✕</button>
+        <h2 class="modal__title" style="text-align: center">複製成功</h2>
+        <p class="modal__text" style="text-align: center">推薦碼已複製到剪貼簿，快去分享給朋友吧。</p>
+        <div class="modal__actions" style="justify-content: center">
+          <button class="pill-button" type="button" data-modal-close="copy-success-modal">知道了</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="toast" data-copy-feedback>複製成功</div>
+
+    <script src="script.js"></script>
+  </body>
+</html>

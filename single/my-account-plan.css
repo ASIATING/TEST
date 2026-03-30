@@ -1,0 +1,11 @@
+body[data-page="my-account-plan"] .account-box,
+body[data-page="my-account-plan"] .account-table,
+body[data-page="my-account-plan"] .plan-strip,
+body[data-page="my-account-plan"] .plan-cards {
+  width: 100%;
+  max-width: none;
+}
+
+body[data-page="my-account-plan"] .plan-cards {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}

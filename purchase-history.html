@@ -6,40 +6,22 @@
     <title>消費紀錄</title>
     <link rel="stylesheet" href="styles.css" />
   </head>
-  <body class="page-body" data-nav="member">
+  <body class="page-body" data-page="purchase-history">
     <header class="topbar">
       <a class="topbar__brand" href="member-center.html" aria-label="friDay 會員中心">
-        <span class="topbar__brand-fri">fri</span>
-        <span class="topbar__brand-y">y</span>
+        <span class="topbar__brand-fri">fri</span><span class="topbar__brand-y">y</span>
       </a>
-      <nav class="topbar__nav" aria-label="主選單">
-        <a href="#" data-nav-key="home">首頁</a>
-        <a href="#">戲劇館</a>
-        <a href="#">電影</a>
-        <a href="#">動漫</a>
-        <a href="#">兒童</a>
-        <a href="member-center.html" data-nav-key="member">會員中心</a>
-        <a href="#">客服</a>
+      <nav class="topbar__nav" aria-label="主導覽">
+        <a href="#">首頁</a><a href="#">電影</a><a href="#">戲劇</a><a href="#">動漫</a><a href="#">綜藝</a><a href="member-center.html" data-nav-key="member">會員中心</a><a href="#">下載 APP</a>
       </nav>
       <div class="topbar__actions">
         <button class="topbar__search" type="button" aria-label="搜尋">⌕</button>
-        <div class="topbar__user" aria-label="會員資訊">
+        <div class="topbar__user">
           <div class="topbar__avatar"></div>
-          <div class="topbar__meta">
-            <span class="topbar__mail">ting@gmail.com</span>
-            <span class="topbar__plan">我是 VIP 會員</span>
-          </div>
+          <div class="topbar__meta"><span class="topbar__mail">ting@gmail.com</span><span class="topbar__plan">白金會員</span></div>
         </div>
-        <a class="pill-button" href="#">53天 VIP</a>
-        <button
-          class="topbar__menu"
-          type="button"
-          aria-label="開啟選單"
-          aria-expanded="false"
-          data-mobile-menu-toggle
-        >
-          ☰
-        </button>
+        <button class="ghost-button" type="button" data-modal-target="invoice-modal">遠傳帳明細</button>
+        <button class="topbar__menu" type="button" aria-label="開啟選單" aria-expanded="false" data-mobile-menu-toggle>☰</button>
       </div>
     </header>
 
@@ -48,48 +30,15 @@
     <div class="shell">
       <aside class="sidebar" aria-label="會員中心側欄" data-mobile-menu>
         <section class="sidebar__section">
-          <h2 class="sidebar__title">總覽</h2>
+          <h2 class="sidebar__title">會員中心</h2>
           <div class="sidebar__list">
-            <a class="sidebar__link" href="member-center.html">
-              <span class="sidebar__dot">◎</span>
-              <span>會員首頁</span>
-            </a>
-          </div>
-        </section>
-
-        <section class="sidebar__section">
-          <h2 class="sidebar__title">個人紀錄</h2>
-          <div class="sidebar__list">
-            <a class="sidebar__link" href="serial-history.html">
-              <span class="sidebar__dot">◌</span>
-              <span>序號兌換紀錄</span>
-            </a>
-            <a class="sidebar__link is-active" href="purchase-history.html">
-              <span class="sidebar__dot">◌</span>
-              <span>消費紀錄</span>
-            </a>
-            <a class="sidebar__link" href="#">
-              <span class="sidebar__dot">◌</span>
-              <span>觀看紀錄</span>
-            </a>
-            <a class="sidebar__link" href="#">
-              <span class="sidebar__dot">◌</span>
-              <span>收藏清單</span>
-            </a>
-          </div>
-        </section>
-
-        <section class="sidebar__section">
-          <h2 class="sidebar__title">活動與方案</h2>
-          <div class="sidebar__list">
-            <a class="sidebar__link" href="bonus-points.html">
-              <span class="sidebar__dot">◌</span>
-              <span>紅利集點說明</span>
-            </a>
-            <a class="sidebar__link" href="#">
-              <span class="sidebar__dot">◌</span>
-              <span>會員權益</span>
-            </a>
+            <a class="sidebar__link" href="member-center.html" data-page-link="member-center"><span class="sidebar__dot"></span><span>會員總覽</span></a>
+            <a class="sidebar__link" href="purchase-history.html" data-page-link="purchase-history"><span class="sidebar__dot"></span><span>消費紀錄</span></a>
+            <a class="sidebar__link" href="serial-history.html" data-page-link="serial-history"><span class="sidebar__dot"></span><span>序號兌換紀錄</span></a>
+            <a class="sidebar__link" href="bonus-points.html" data-page-link="bonus-points"><span class="sidebar__dot"></span><span>紅利集點說明</span></a>
+            <a class="sidebar__link" href="my-account-plan.html" data-page-link="my-account-plan"><span class="sidebar__dot"></span><span>我的帳號與方案</span></a>
+            <a class="sidebar__link" href="refer-friends.html" data-page-link="refer-friends"><span class="sidebar__dot"></span><span>推薦好友</span></a>
+            <a class="sidebar__link" href="device-management.html" data-page-link="device-management"><span class="sidebar__dot"></span><span>裝置管理</span></a>
           </div>
         </section>
       </aside>
@@ -100,230 +49,193 @@
         <header class="page-header">
           <div>
             <h1 class="page-title">消費紀錄</h1>
-            <p class="page-subtitle">
-              <span class="table-note">有線電視服務商之用戶：消費金額與使用期限請依您的有線電視帳單為準。</span>
-            </p>
+            <p class="page-subtitle">有線電視服務商與中嘉、TBC 台灣寬頻等之用戶，消費金額與使用期限請依您的有線電視帳單為準。</p>
           </div>
-          <div class="page-actions">
-            <button class="ghost-button" type="button">遠傳幣明細</button>
-          </div>
+          <button class="ghost-button" type="button" data-modal-target="invoice-modal">遠傳帳明細</button>
         </header>
 
-        <div class="desktop-table">
-          <div class="table-shell table-shell--purchase">
-            <div class="table-head">
-              <div class="table-cell">扣款時間</div>
-              <div class="table-cell">項目名稱</div>
-              <div class="table-cell">使用期限</div>
-              <div class="table-cell">付款方式</div>
-              <div class="table-cell">金額</div>
-              <div class="table-cell">訂購資訊</div>
+        <section class="page-section">
+          <div class="desktop-table">
+            <div class="table-shell purchase-table">
+              <div class="table-head">
+                <div class="table-cell">扣款時間</div>
+                <div class="table-cell">項目名稱</div>
+                <div class="table-cell">使用期限</div>
+                <div class="table-cell">付款方式</div>
+                <div class="table-cell">金額</div>
+                <div class="table-cell">訂購資訊</div>
+              </div>
+            </div>
+
+            <div class="purchase-table">
+              <article class="purchase-entry" id="purchase-desktop-1">
+                <div class="table-summary table-row">
+                  <div class="table-cell">2022/02/08<br />01:33</div>
+                  <div class="table-cell"><span class="table-row__strong">影劇館續租型贈品：「用券」型單片任選 2 部</span></div>
+                  <div class="table-cell">2022/02/08 00:00 ~<br />2022/03/09 23:59</div>
+                  <div class="table-cell">免費</div>
+                  <div class="table-cell">NT$ 0</div>
+                  <div class="table-cell purchase-entry__action-cell">
+                    <button class="table-badge" type="button" data-accordion-trigger="purchase-desktop-1" aria-expanded="false">看片明細</button>
+                    <span class="purchase-entry__note">未觀看數：0</span>
+                  </div>
+                </div>
+                <div class="purchase-entry__detail" data-accordion-panel="purchase-desktop-1">
+                  <div class="purchase-entry__detail-head">
+                    <div class="purchase-entry__detail-title">看片明細</div>
+                    <div class="purchase-entry__detail-subtitle">使用期限：2025/11/30 ~ 2025/12/30</div>
+                  </div>
+                  <div class="purchase-entry__detail-table">
+                    <div class="purchase-entry__detail-row purchase-entry__detail-row--head">
+                      <div>兌換時間</div>
+                      <div>影片名稱</div>
+                      <div>觀看期限</div>
+                    </div>
+                    <div class="purchase-entry__detail-row">
+                      <div>2022/02/08 01:33</div>
+                      <div>密弒遊戲 2：勝者危亡</div>
+                      <div>2022/02/08 00:00 ~ 2022/03/09 23:59</div>
+                    </div>
+                    <div class="purchase-entry__detail-row">
+                      <div>2022/02/08 01:33</div>
+                      <div>惡靈古堡首部曲：拉昆市</div>
+                      <div>2022/02/08 00:00 ~ 2022/03/09 23:59</div>
+                    </div>
+                  </div>
+                </div>
+              </article>
+
+              <article class="purchase-entry" id="purchase-desktop-2">
+                <div class="table-summary table-row">
+                  <div class="table-cell">2022/02/08<br />01:33</div>
+                  <div class="table-cell"><span class="table-row__strong">friDay影音影劇月租暢看-常客方案</span></div>
+                  <div class="table-cell">2022/02/08 00:00 ~<br />2022/03/09 23:59</div>
+                  <div class="table-cell">遠傳 friDay 聯名卡</div>
+                  <div class="table-cell">NT$ 159</div>
+                  <div class="table-cell purchase-entry__action-cell">
+                    <button class="table-badge" type="button" data-modal-target="invoice-modal">發票明細</button>
+                  </div>
+                </div>
+              </article>
+
+              <article class="purchase-entry" id="purchase-desktop-3">
+                <div class="table-summary table-row">
+                  <div class="table-cell">2022/02/08<br />01:33</div>
+                  <div class="table-cell"><span class="table-row__strong">單片租借</span></div>
+                  <div class="table-cell">2022/02/08 00:00 ~<br />2022/03/09 23:59</div>
+                  <div class="table-cell">遠傳 friDay 聯名卡</div>
+                  <div class="table-cell">NT$ 9,995</div>
+                  <div class="table-cell purchase-entry__action-cell">
+                    <button class="table-badge" type="button" data-modal-target="invoice-modal">發票明細</button>
+                    <button class="table-badge" type="button" data-accordion-trigger="purchase-desktop-3" aria-expanded="false">看片明細</button>
+                    <span class="purchase-entry__note">未觀看數：1</span>
+                  </div>
+                </div>
+                <div class="purchase-entry__detail" data-accordion-panel="purchase-desktop-3">
+                  <div class="purchase-entry__detail-head">
+                    <div class="purchase-entry__detail-title">看片明細</div>
+                    <div class="purchase-entry__detail-subtitle">使用期限：2025/11/30 ~ 2025/12/30</div>
+                  </div>
+                  <div class="purchase-entry__detail-table">
+                    <div class="purchase-entry__detail-row purchase-entry__detail-row--head">
+                      <div>兌換時間</div>
+                      <div>影片名稱</div>
+                      <div>觀看期限</div>
+                    </div>
+                    <div class="purchase-entry__detail-row purchase-entry__detail-row--empty">
+                      <div>---</div>
+                      <div><button class="outline-button" type="button">前往選片</button></div>
+                      <div>---</div>
+                    </div>
+                  </div>
+                </div>
+              </article>
+
+              <article class="purchase-entry" id="purchase-desktop-4">
+                <div class="table-summary table-row">
+                  <div class="table-cell">2022/02/08<br />01:33</div>
+                  <div class="table-cell"><span class="table-row__strong">影劇館續租型贈品：「用券」型單片任選 2 部</span></div>
+                  <div class="table-cell">2022/02/08 00:00 ~<br />2022/03/09 23:59</div>
+                  <div class="table-cell">免費</div>
+                  <div class="table-cell">NT$ 0</div>
+                  <div class="table-cell purchase-entry__action-cell">
+                    <button class="table-badge" type="button" data-accordion-trigger="purchase-desktop-4" aria-expanded="false">看片明細</button>
+                    <span class="purchase-entry__note">未觀看數：2</span>
+                  </div>
+                </div>
+                <div class="purchase-entry__detail" data-accordion-panel="purchase-desktop-4">
+                  <div class="purchase-entry__detail-head">
+                    <div class="purchase-entry__detail-title">看片明細</div>
+                    <div class="purchase-entry__detail-subtitle">使用期限：2025/11/30 ~ 2025/12/30</div>
+                  </div>
+                  <div class="purchase-entry__detail-table">
+                    <div class="purchase-entry__detail-row purchase-entry__detail-row--head">
+                      <div>兌換時間</div>
+                      <div>影片名稱</div>
+                      <div>觀看期限</div>
+                    </div>
+                    <div class="purchase-entry__detail-row">
+                      <div>2022/02/08 01:33</div>
+                      <div>密弒遊戲 2：勝者危亡</div>
+                      <div>2022/02/08 00:00 ~ 2022/03/09 23:59</div>
+                    </div>
+                  </div>
+                </div>
+              </article>
             </div>
           </div>
 
-          <article class="purchase-entry" id="purchase-desktop-1">
-            <div class="table-summary table-row table-row--purchase">
-              <div class="table-cell">2022/02/08 01:33</div>
-              <div class="table-cell"><span class="table-row__strong">影劇館續租型贈品：「用券」型單片任選 2 部</span></div>
-              <div class="table-cell">2022/02/08 00:00 ~ 2022/03/09 23:59</div>
-              <div class="table-cell">免費</div>
-              <div class="table-cell">NT$ 0</div>
-              <div class="table-cell purchase-entry__action-cell">
-                <button class="table-badge purchase-entry__inline-button" type="button" data-accordion-trigger="purchase-desktop-1" aria-expanded="false">看片明細</button>
-                <span class="purchase-entry__note">未觀看數：0</span>
+          <div class="mobile-list">
+            <article class="mobile-card purchase-entry" id="purchase-mobile-1">
+              <div class="mobile-card__pair"><span class="mobile-card__label">項目名稱</span><span class="mobile-card__value mobile-card__value--strong">影劇館續租型贈品：「用券」型單片任選 2 部</span></div>
+              <div class="mobile-card__pair"><span class="mobile-card__label">扣款時間</span><span class="mobile-card__value">2022/02/08 01:33</span></div>
+              <div class="mobile-card__pair"><span class="mobile-card__label">使用期限</span><span class="mobile-card__value">2022/02/08 00:00 ~ 2022/03/09 23:59</span></div>
+              <div class="mobile-card__pair"><span class="mobile-card__label">訂購資訊</span><span class="mobile-card__value">免費・NT$ 0</span></div>
+              <div class="mobile-card__actions">
+                <button class="table-badge" type="button" data-accordion-trigger="purchase-mobile-1" aria-expanded="false">看片明細</button>
               </div>
-            </div>
-            <div class="purchase-entry__detail" data-accordion-panel="purchase-desktop-1">
-              <div class="purchase-entry__detail-head">
-                <div class="purchase-entry__detail-title">看片明細</div>
-                <div class="purchase-entry__detail-subtitle">使用期限：2025/11/30 ~ 2025/12/30</div>
+              <div class="mobile-accordion__panel" data-accordion-panel="purchase-mobile-1">
+                <div class="mobile-card__pair"><span class="mobile-card__label">影片名稱</span><span class="mobile-card__value">密弒遊戲 2：勝者危亡</span></div>
+                <div class="mobile-card__pair"><span class="mobile-card__label">觀看期限</span><span class="mobile-card__value">2022/02/08 00:00 ~ 2022/03/09 23:59</span></div>
               </div>
-              <div class="purchase-entry__detail-table">
-                <div class="purchase-entry__detail-row purchase-entry__detail-row--head">
-                  <div>兌換時間</div>
-                  <div>影片名稱</div>
-                  <div>觀看期限</div>
-                </div>
-                <div class="purchase-entry__detail-row">
-                  <div>2022/02/08 01:33</div>
-                  <div>密弒遊戲 2：勝者危亡</div>
-                  <div>2022/02/08 00:00 ~ 2022/03/09 23:59</div>
-                </div>
-                <div class="purchase-entry__detail-row">
-                  <div>2022/02/08 01:33</div>
-                  <div>惡靈古堡首部曲：拉昆市</div>
-                  <div>2022/02/08 00:00 ~ 2022/03/09 23:59</div>
-                </div>
-              </div>
-            </div>
-          </article>
+            </article>
 
-          <article class="purchase-entry" id="purchase-desktop-2">
-            <div class="table-summary table-row table-row--purchase">
-              <div class="table-cell">2022/02/08 01:33</div>
-              <div class="table-cell"><span class="table-row__strong">friDay影音影劇月租暢看-常客方案</span></div>
-              <div class="table-cell">2022/02/08 00:00 ~ 2022/03/09 23:59</div>
-              <div class="table-cell">遠傳 friDay 聯名卡</div>
-              <div class="table-cell">NT$ 159</div>
-              <div class="table-cell purchase-entry__action-cell">
+            <article class="mobile-card purchase-entry" id="purchase-mobile-2">
+              <div class="mobile-card__pair"><span class="mobile-card__label">項目名稱</span><span class="mobile-card__value mobile-card__value--strong">friDay影音影劇月租暢看-常客方案</span></div>
+              <div class="mobile-card__pair"><span class="mobile-card__label">付款方式</span><span class="mobile-card__value">遠傳 friDay 聯名卡</span></div>
+              <div class="mobile-card__pair"><span class="mobile-card__label">金額</span><span class="mobile-card__value">NT$ 159</span></div>
+              <div class="mobile-card__actions">
                 <button class="table-badge" type="button" data-modal-target="invoice-modal">發票明細</button>
               </div>
-            </div>
-          </article>
+            </article>
+          </div>
+        </section>
 
-          <article class="purchase-entry" id="purchase-desktop-3">
-            <div class="table-summary table-row table-row--purchase">
-              <div class="table-cell">2022/02/08 01:33</div>
-              <div class="table-cell"><span class="table-row__strong">單片租借</span></div>
-              <div class="table-cell">2022/02/08 00:00 ~ 2022/03/09 23:59</div>
-              <div class="table-cell">遠傳 friDay 聯名卡</div>
-              <div class="table-cell">NT$ 9,995</div>
-              <div class="table-cell purchase-entry__action-cell">
-                <button class="table-badge" type="button" data-modal-target="invoice-modal">發票明細</button>
-                <button class="table-badge purchase-entry__inline-button" type="button" data-accordion-trigger="purchase-desktop-3" aria-expanded="false">看片明細</button>
-                <span class="purchase-entry__note">未觀看數：1</span>
-              </div>
-            </div>
-            <div class="purchase-entry__detail" data-accordion-panel="purchase-desktop-3">
-              <div class="purchase-entry__detail-head">
-                <div class="purchase-entry__detail-title">看片明細</div>
-                <div class="purchase-entry__detail-subtitle">使用期限：2025/11/30 ~ 2025/12/30</div>
-              </div>
-              <div class="purchase-entry__detail-table">
-                <div class="purchase-entry__detail-row purchase-entry__detail-row--head">
-                  <div>兌換時間</div>
-                  <div>影片名稱</div>
-                  <div>觀看期限</div>
-                </div>
-                <div class="purchase-entry__detail-row purchase-entry__detail-row--empty">
-                  <div>---</div>
-                  <div><button class="outline-button" type="button">前往選片</button></div>
-                  <div>---</div>
-                </div>
-              </div>
-            </div>
-          </article>
+        <div class="table-pagination">
+          <button class="table-pagination__button">‹</button>
+          <button class="table-pagination__button is-active">1</button>
+          <button class="table-pagination__button">2</button>
+          <button class="table-pagination__button">3</button>
+          <button class="table-pagination__button">›</button>
         </div>
 
-        <div class="mobile-list">
-          <article class="mobile-card purchase-entry" id="purchase-mobile-1">
-            <button class="mobile-accordion__trigger" type="button" data-accordion-trigger="purchase-mobile-1" aria-expanded="false">
-              <div class="mobile-accordion__summary">
-                <div class="mobile-card__pair">
-                  <span class="mobile-card__label">項目名稱</span>
-                  <span class="mobile-card__value mobile-card__value--strong">看片券包月專案：單片任選 2 部</span>
-                </div>
-                <div class="mobile-card__pair">
-                  <span class="mobile-card__label">扣款時間</span>
-                  <span class="mobile-card__value">2023/06/08 01:33</span>
-                </div>
-              </div>
-            </button>
-            <div class="mobile-accordion__panel" data-accordion-panel="purchase-mobile-1">
-              <div class="mobile-accordion__divider"></div>
-              <div class="mobile-card__grid">
-                <div class="mobile-card__pair">
-                  <span class="mobile-card__label">使用期限</span>
-                  <span class="mobile-card__value">2023/06/08 00:00 ~ 2023/07/09 23:59</span>
-                </div>
-                <div class="mobile-card__pair">
-                  <span class="mobile-card__label">付款方式</span>
-                  <span class="mobile-card__value">免費</span>
-                </div>
-                <div class="mobile-card__pair">
-                  <span class="mobile-card__label">金額</span>
-                  <span class="mobile-card__value">NT$ 0</span>
-                </div>
-              </div>
-              <div class="mobile-card__footer">
-                <button class="outline-button" type="button" data-modal-target="invoice-modal">發票明細</button>
-              </div>
-            </div>
-          </article>
-
-          <article class="mobile-card purchase-entry" id="purchase-mobile-2">
-            <button class="mobile-accordion__trigger" type="button" data-accordion-trigger="purchase-mobile-2" aria-expanded="false">
-              <div class="mobile-accordion__summary">
-                <div class="mobile-card__pair">
-                  <span class="mobile-card__label">項目名稱</span>
-                  <span class="mobile-card__value mobile-card__value--strong">friDay影音影劇月租暢看 常客方案</span>
-                </div>
-                <div class="mobile-card__pair">
-                  <span class="mobile-card__label">扣款時間</span>
-                  <span class="mobile-card__value">2023/07/08 01:33</span>
-                </div>
-              </div>
-            </button>
-            <div class="mobile-accordion__panel" data-accordion-panel="purchase-mobile-2">
-              <div class="mobile-accordion__divider"></div>
-              <div class="mobile-card__grid">
-                <div class="mobile-card__pair">
-                  <span class="mobile-card__label">付款方式</span>
-                  <span class="mobile-card__value">遠傳 friDay 聯名卡</span>
-                </div>
-                <div class="mobile-card__pair">
-                  <span class="mobile-card__label">金額</span>
-                  <span class="mobile-card__value">NT$ 159</span>
-                </div>
-              </div>
-              <div class="mobile-card__footer">
-                <button class="outline-button" type="button" data-modal-target="invoice-modal">發票明細</button>
-              </div>
-            </div>
-          </article>
-        </div>
-
-        <nav class="pagination" aria-label="分頁">
-          <button class="pagination__button" type="button">←</button>
-          <button class="pagination__button is-active">1</button>
-          <button class="pagination__button">2</button>
-          <button class="pagination__button">3</button>
-          <button class="pagination__button">4</button>
-          <button class="pagination__button">→</button>
-        </nav>
+        <footer class="footer">
+          <div class="footer__links">
+            <a href="#">關於服務</a><a href="#">方案說明</a><a href="#">常見問題</a><a href="#">會員服務條款</a><a href="#">隱私條款</a><a href="#">著作權保護</a><a href="#">異業合作</a><a href="#">影片許願池</a><a href="#">下載 APP</a>
+          </div>
+          <div class="footer__copy">Copyright © 2026 friDay影音. All rights reserved.</div>
+        </footer>
       </main>
     </div>
 
-    <footer class="site-footer">
-      <div class="site-footer__wrap">
-        <div class="site-footer__links">
-          <a href="#">關於服務</a>
-          <a href="#">序號兌換</a>
-          <a href="#">方案說明</a>
-          <a href="#">常見問題</a>
-          <a href="#">會員服務條款</a>
-          <a href="#">隱私條款</a>
-          <a href="#">下載 APP</a>
-        </div>
-        <div class="site-footer__divider"></div>
-        <div class="site-footer__social">
-          <span>Follow us</span>
-          <span class="site-footer__social-badge">f</span>
-          <span class="site-footer__social-badge">ig</span>
-          <span class="site-footer__social-badge">yt</span>
-          <span class="site-footer__social-badge">in</span>
-        </div>
-        <div class="site-footer__divider"></div>
-        <div class="site-footer__meta">
-          <span>本頁為依據 Pencil 設計稿完成的靜態切版示意，保留後續串接正式資料與素材的空間。</span>
-          <span>Copyright © friDay 影音</span>
-        </div>
-      </div>
-    </footer>
-
-    <div class="modal" id="invoice-modal" aria-hidden="true">
-      <div class="modal__dialog">
-        <div class="modal__header">
-          <h2 class="modal__title">發票明細</h2>
-        </div>
-        <button class="modal__close" type="button" data-modal-close="invoice-modal" aria-label="關閉">×</button>
-        <div class="modal__body">
-          <div class="modal__image">
-            <img src="assets/invoice-sample.svg" alt="發票示意圖" />
-          </div>
-          <div class="modal__footer">
-            <button class="pill-button" type="button" data-modal-close="invoice-modal">我知道了</button>
-          </div>
+    <div class="modal" id="invoice-modal" aria-hidden="true" role="dialog" aria-modal="true">
+      <div class="modal__dialog modal__dialog--md">
+        <button class="modal__close" type="button" aria-label="關閉" data-modal-close="invoice-modal">✕</button>
+        <h2 class="modal__title">發票明細</h2>
+        <p class="modal__text">以下資訊對應本筆訂單的發票內容與付款資料。</p>
+        <img src="assets/invoice-sample.svg" alt="發票範例" style="margin-top: 20px; width: 100%; border-radius: 18px" />
+        <div class="modal__actions">
+          <button class="pill-button" type="button" data-modal-close="invoice-modal">完成</button>
         </div>
       </div>
     </div>

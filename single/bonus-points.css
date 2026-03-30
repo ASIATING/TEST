@@ -1,0 +1,551 @@
+body[data-page="bonus-points"] .bonus-page {
+  padding-right: 12px;
+}
+
+body[data-page="bonus-points"] .content-block {
+  margin-top: 22px;
+}
+
+body[data-page="bonus-points"] .page-head {
+  margin-bottom: 18px;
+}
+
+body[data-page="bonus-points"] .section-heading--lined {
+  position: relative;
+  display: block;
+  margin-bottom: 12px;
+  padding-bottom: 12px;
+}
+
+body[data-page="bonus-points"] .section-heading--lined::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 1px;
+  background: rgba(255, 255, 255, 0.12);
+}
+
+body[data-page="bonus-points"] .section-heading--lined .section-heading__title {
+  font-size: 18px;
+}
+
+body[data-page="bonus-points"] .bonus-list {
+  display: grid;
+  gap: 10px;
+}
+
+body[data-page="bonus-points"] .bonus-row {
+  display: grid;
+  grid-template-columns: 190px minmax(0, 1fr) 148px;
+  align-items: center;
+  gap: 18px;
+  padding: 9px 12px;
+  border-radius: 8px;
+  background: #26345f;
+  box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.04);
+}
+
+body[data-page="bonus-points"] .bonus-row__visual {
+  width: 100%;
+}
+
+body[data-page="bonus-points"] .bonus-banner {
+  position: relative;
+  display: flex;
+  align-items: center;
+  min-height: 60px;
+  padding: 12px 14px;
+  border-radius: 6px;
+  overflow: hidden;
+  color: #ffffff;
+}
+
+body[data-page="bonus-points"] .bonus-banner::before,
+body[data-page="bonus-points"] .bonus-banner::after {
+  content: "";
+  position: absolute;
+  inset: auto;
+  pointer-events: none;
+}
+
+body[data-page="bonus-points"] .bonus-banner--daily {
+  background: linear-gradient(135deg, #824fd8 0%, #3f59ef 100%);
+}
+
+body[data-page="bonus-points"] .bonus-banner--daily::before {
+  top: 8px;
+  left: 10px;
+  width: 76px;
+  height: 34px;
+  border: 2px solid rgba(255, 255, 255, 0.9);
+  border-radius: 999px;
+  transform: rotate(-15deg);
+}
+
+body[data-page="bonus-points"] .bonus-banner--daily::after {
+  left: 27px;
+  top: 19px;
+  width: 36px;
+  height: 2px;
+  background: rgba(255, 255, 255, 0.75);
+  box-shadow:
+    0 8px 0 rgba(255, 255, 255, 0.75),
+    0 16px 0 rgba(255, 255, 255, 0.75);
+  transform: rotate(-15deg);
+}
+
+body[data-page="bonus-points"] .bonus-banner--birthday {
+  background: linear-gradient(135deg, #dc6c58 0%, #f5a74d 100%);
+}
+
+body[data-page="bonus-points"] .bonus-banner--birthday::before {
+  right: 16px;
+  top: 14px;
+  width: 34px;
+  height: 34px;
+  border-radius: 4px;
+  background: rgba(255, 255, 255, 0.18);
+  transform: rotate(12deg);
+}
+
+body[data-page="bonus-points"] .bonus-banner--weekly {
+  background:
+    linear-gradient(0deg, rgba(0, 0, 0, 0.42), rgba(0, 0, 0, 0.42)),
+    linear-gradient(135deg, #56461b 0%, #181818 100%);
+}
+
+body[data-page="bonus-points"] .bonus-banner--weekly::before {
+  left: 0;
+  right: 0;
+  top: 50%;
+  height: 1px;
+  background: rgba(255, 255, 255, 0.08);
+}
+
+body[data-page="bonus-points"] .bonus-banner--starter {
+  background: linear-gradient(135deg, #1e5671 0%, #21b2ff 100%);
+}
+
+body[data-page="bonus-points"] .bonus-banner--starter::before {
+  inset: 8px 10px auto auto;
+  width: 58px;
+  height: 18px;
+  border-radius: 999px;
+  background: #18dbff;
+}
+
+body[data-page="bonus-points"] .bonus-banner--first-watch {
+  background: linear-gradient(135deg, #171717 0%, #4d4d4d 100%);
+}
+
+body[data-page="bonus-points"] .bonus-banner--first-watch::before {
+  left: 10px;
+  top: 14px;
+  width: 42px;
+  height: 28px;
+  border-radius: 4px;
+  border: 2px solid rgba(255, 255, 255, 0.78);
+}
+
+body[data-page="bonus-points"] .bonus-banner--first-watch::after {
+  left: 27px;
+  top: 22px;
+  width: 0;
+  height: 0;
+  border-top: 6px solid transparent;
+  border-bottom: 6px solid transparent;
+  border-left: 10px solid rgba(255, 255, 255, 0.92);
+}
+
+body[data-page="bonus-points"] .bonus-banner__chip,
+body[data-page="bonus-points"] .bonus-banner__value,
+body[data-page="bonus-points"] .bonus-banner__text,
+body[data-page="bonus-points"] .bonus-banner__eyebrow,
+body[data-page="bonus-points"] .bonus-banner__headline {
+  position: relative;
+  z-index: 1;
+}
+
+body[data-page="bonus-points"] .bonus-banner__chip {
+  position: absolute;
+  top: 15px;
+  left: 22px;
+  font-size: 10px;
+  font-weight: 700;
+  transform: rotate(-15deg);
+}
+
+body[data-page="bonus-points"] .bonus-banner__value {
+  margin-left: auto;
+  font-size: 46px;
+  font-weight: 900;
+  line-height: 0.9;
+  color: #ffef40;
+}
+
+body[data-page="bonus-points"] .bonus-banner__text {
+  margin-left: 6px;
+  font-size: 16px;
+  line-height: 1;
+  font-weight: 900;
+}
+
+body[data-page="bonus-points"] .bonus-banner__eyebrow {
+  align-self: flex-start;
+  font-size: 11px;
+  opacity: 0.92;
+}
+
+body[data-page="bonus-points"] .bonus-banner__headline {
+  font-size: 16px;
+  font-weight: 800;
+  line-height: 1.1;
+}
+
+body[data-page="bonus-points"] .bonus-row__content {
+  min-width: 0;
+}
+
+body[data-page="bonus-points"] .bonus-row__head {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+body[data-page="bonus-points"] .bonus-row__title {
+  color: #ffffff;
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+body[data-page="bonus-points"] .bonus-row__desc {
+  margin-top: 8px;
+  color: #a8b8df;
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+body[data-page="bonus-points"] .bonus-row__side {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  justify-content: center;
+  gap: 0;
+}
+
+body[data-page="bonus-points"] .bonus-row__date {
+  margin-left: auto;
+  color: #9fb0d8;
+  font-size: 11px;
+  line-height: 1.35;
+  text-align: right;
+  white-space: nowrap;
+}
+
+body[data-page="bonus-points"] .bonus-row__actions {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 6px;
+  width: 100%;
+}
+
+body[data-page="bonus-points"] .bonus-action {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  min-height: 28px;
+  padding: 0 12px;
+  border-radius: 999px;
+  font-weight: 700;
+  font-size: 11px;
+  line-height: 1;
+  white-space: nowrap;
+}
+
+body[data-page="bonus-points"] .bonus-action--primary {
+  background: linear-gradient(135deg, #40a7ff 0%, #1f86ff 100%);
+  border: 1px solid rgba(88, 188, 255, 0.28);
+  color: #ffffff;
+  box-shadow: 0 8px 16px rgba(36, 139, 255, 0.18);
+}
+
+body[data-page="bonus-points"] .bonus-action--ghost {
+  border: 1px solid rgba(255, 255, 255, 0.52);
+  background: rgba(255, 255, 255, 0.02);
+  color: #ffffff;
+}
+
+body[data-page="bonus-points"] .bonus-info-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px;
+  padding-top: 10px;
+}
+
+body[data-page="bonus-points"] .bonus-info-card {
+  text-align: center;
+}
+
+body[data-page="bonus-points"] .bonus-info-card__icon {
+  position: relative;
+  width: 134px;
+  height: 104px;
+  margin: 0 auto 18px;
+}
+
+body[data-page="bonus-points"] .bonus-info-card__icon::before,
+body[data-page="bonus-points"] .bonus-info-card__icon::after {
+  content: "";
+  position: absolute;
+}
+
+body[data-page="bonus-points"] .bonus-info-card__icon--collect::before {
+  inset: 8px 28px 8px 28px;
+  border: 2px solid rgba(255, 255, 255, 0.88);
+  border-radius: 3px;
+}
+
+body[data-page="bonus-points"] .bonus-info-card__icon--collect::after {
+  left: 40px;
+  bottom: 20px;
+  width: 0;
+  height: 0;
+  border-top: 9px solid transparent;
+  border-bottom: 9px solid transparent;
+  border-left: 14px solid rgba(255, 255, 255, 0.92);
+}
+
+body[data-page="bonus-points"] .bonus-info-card__icon--redeem::before {
+  left: 26px;
+  top: 18px;
+  width: 58px;
+  height: 52px;
+  border: 2px solid rgba(255, 255, 255, 0.9);
+}
+
+body[data-page="bonus-points"] .bonus-info-card__icon--redeem::after {
+  right: 28px;
+  top: 14px;
+  width: 24px;
+  height: 40px;
+  border-radius: 14px 14px 4px 4px;
+  background: rgba(255, 255, 255, 0.18);
+}
+
+body[data-page="bonus-points"] .bonus-info-card__icon--expiry::before {
+  inset: 14px 20px 14px 20px;
+  border: 2px solid rgba(255, 255, 255, 0.9);
+}
+
+body[data-page="bonus-points"] .bonus-info-card__icon--expiry::after {
+  left: 34px;
+  right: 34px;
+  top: 30px;
+  height: 2px;
+  background: rgba(255, 255, 255, 0.9);
+  box-shadow:
+    -24px -12px 0 -1px rgba(255, 255, 255, 0.9),
+    24px -12px 0 -1px rgba(255, 255, 255, 0.9);
+}
+
+body[data-page="bonus-points"] .bonus-info-card__p {
+  position: absolute;
+  right: 16px;
+  bottom: 8px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background: #12bfff;
+  color: #ffffff;
+  font-size: 20px;
+  font-weight: 800;
+}
+
+body[data-page="bonus-points"] .bonus-info-card__title {
+  color: #ffffff;
+  font-size: 15px;
+  font-weight: 700;
+}
+
+body[data-page="bonus-points"] .bonus-info-card__text {
+  margin-top: 12px;
+  color: #d5def5;
+  font-size: 12px;
+  line-height: 1.75;
+}
+
+body[data-page="bonus-points"] .bonus-info-note {
+  margin-top: 28px;
+  color: #cad4ef;
+  font-size: 12px;
+  text-align: center;
+}
+
+body[data-page="bonus-points"] .bonus-app-cta {
+  display: flex;
+  justify-content: center;
+  margin-top: 16px;
+}
+
+body[data-page="bonus-points"] .bonus-app-cta .primary-button {
+  min-width: 132px;
+  min-height: 34px;
+  font-size: 12px;
+  background: linear-gradient(135deg, #10b8ff 0%, #2587ff 100%);
+  box-shadow: 0 10px 18px rgba(17, 146, 255, 0.24);
+}
+
+@media (max-width: 900px) {
+  body[data-page="bonus-points"] .bonus-page {
+    padding-right: 10px;
+  }
+
+  body[data-page="bonus-points"] .main {
+    padding: 12px 10px 24px;
+  }
+
+  body[data-page="bonus-points"] .page-head {
+    margin-bottom: 14px;
+  }
+
+  body[data-page="bonus-points"] .page-title {
+    font-size: 18px;
+  }
+
+  body[data-page="bonus-points"] .section-heading--lined {
+    margin-bottom: 10px;
+    padding-bottom: 10px;
+  }
+
+  body[data-page="bonus-points"] .section-heading--lined .section-heading__title {
+    font-size: 13px;
+  }
+
+  body[data-page="bonus-points"] .bonus-list {
+    gap: 8px;
+  }
+
+  body[data-page="bonus-points"] .bonus-row {
+    grid-template-columns: 128px minmax(0, 1fr);
+    gap: 10px;
+    padding: 6px;
+    align-items: start;
+  }
+
+  body[data-page="bonus-points"] .bonus-banner {
+    min-height: 58px;
+    padding: 8px 10px;
+  }
+
+  body[data-page="bonus-points"] .bonus-banner__value {
+    font-size: 38px;
+  }
+
+  body[data-page="bonus-points"] .bonus-banner__text {
+    font-size: 13px;
+  }
+
+  body[data-page="bonus-points"] .bonus-banner__eyebrow {
+    font-size: 9px;
+  }
+
+  body[data-page="bonus-points"] .bonus-banner__headline {
+    font-size: 13px;
+  }
+
+  body[data-page="bonus-points"] .bonus-row__title {
+    font-size: 13px;
+  }
+
+  body[data-page="bonus-points"] .bonus-row__head {
+    align-items: flex-start;
+    gap: 10px;
+  }
+
+  body[data-page="bonus-points"] .bonus-row__desc {
+    margin-top: 4px;
+    font-size: 10px;
+    line-height: 1.5;
+  }
+
+  body[data-page="bonus-points"] .bonus-row__side {
+    grid-column: 2 / 3;
+    align-items: center;
+    justify-content: center;
+    margin-top: 4px;
+  }
+
+  body[data-page="bonus-points"] .bonus-row__date {
+    flex: 0 0 auto;
+    font-size: 9px;
+    text-align: right;
+    white-space: normal;
+  }
+
+  body[data-page="bonus-points"] .bonus-row__actions {
+    flex-direction: row;
+    flex-wrap: wrap;
+    width: 100%;
+    justify-content: center;
+  }
+
+  body[data-page="bonus-points"] .bonus-action {
+    width: auto;
+    min-height: 24px;
+    padding: 0 10px;
+    font-size: 10px;
+  }
+
+  body[data-page="bonus-points"] .bonus-info-grid {
+    gap: 12px;
+    padding-top: 8px;
+  }
+
+  body[data-page="bonus-points"] .bonus-info-card__icon {
+    width: 82px;
+    height: 72px;
+    margin-bottom: 10px;
+  }
+
+  body[data-page="bonus-points"] .bonus-info-card__p {
+    right: 8px;
+    bottom: 2px;
+    width: 22px;
+    height: 22px;
+    font-size: 15px;
+  }
+
+  body[data-page="bonus-points"] .bonus-info-card__title {
+    font-size: 12px;
+  }
+
+  body[data-page="bonus-points"] .bonus-info-card__text {
+    margin-top: 8px;
+    font-size: 10px;
+    line-height: 1.55;
+    text-align: left;
+  }
+
+  body[data-page="bonus-points"] .bonus-info-note {
+    margin-top: 18px;
+    font-size: 10px;
+  }
+
+  body[data-page="bonus-points"] .bonus-app-cta {
+    margin-top: 12px;
+  }
+
+  body[data-page="bonus-points"] .bonus-app-cta .primary-button {
+    min-width: 114px;
+    min-height: 32px;
+    font-size: 11px;
+  }
+}

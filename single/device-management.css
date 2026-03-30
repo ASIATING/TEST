@@ -1,0 +1,13 @@
+body[data-page="device-management"] .page-head {
+  margin-bottom: 20px;
+}
+
+body[data-page="device-management"] .device-grid-shell {
+  width: 100%;
+  max-width: none;
+  gap: 16px;
+}
+
+body[data-page="device-management"] .device-card-compact {
+  min-height: 76px;
+}

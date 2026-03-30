@@ -6,40 +6,22 @@
     <title>序號兌換紀錄</title>
     <link rel="stylesheet" href="styles.css" />
   </head>
-  <body class="page-body" data-nav="member">
+  <body class="page-body" data-page="serial-history">
     <header class="topbar">
       <a class="topbar__brand" href="member-center.html" aria-label="friDay 會員中心">
-        <span class="topbar__brand-fri">fri</span>
-        <span class="topbar__brand-y">y</span>
+        <span class="topbar__brand-fri">fri</span><span class="topbar__brand-y">y</span>
       </a>
-      <nav class="topbar__nav" aria-label="主選單">
-        <a href="#" data-nav-key="home">首頁</a>
-        <a href="#">戲劇館</a>
-        <a href="#">電影</a>
-        <a href="#">動漫</a>
-        <a href="#">兒童</a>
-        <a href="member-center.html" data-nav-key="member">會員中心</a>
-        <a href="#">客服</a>
+      <nav class="topbar__nav" aria-label="主導覽">
+        <a href="#">首頁</a><a href="#">電影</a><a href="#">戲劇</a><a href="#">動漫</a><a href="#">綜藝</a><a href="member-center.html" data-nav-key="member">會員中心</a><a href="#">下載 APP</a>
       </nav>
       <div class="topbar__actions">
         <button class="topbar__search" type="button" aria-label="搜尋">⌕</button>
-        <div class="topbar__user" aria-label="會員資訊">
+        <div class="topbar__user">
           <div class="topbar__avatar"></div>
-          <div class="topbar__meta">
-            <span class="topbar__mail">ting@gmail.com</span>
-            <span class="topbar__plan">我是 VIP 會員</span>
-          </div>
+          <div class="topbar__meta"><span class="topbar__mail">ting@gmail.com</span><span class="topbar__plan">白金會員</span></div>
         </div>
-        <a class="pill-button" href="#">53天 VIP</a>
-        <button
-          class="topbar__menu"
-          type="button"
-          aria-label="開啟選單"
-          aria-expanded="false"
-          data-mobile-menu-toggle
-        >
-          ☰
-        </button>
+        <a class="pill-button" href="bonus-points.html">查看點數</a>
+        <button class="topbar__menu" type="button" aria-label="開啟選單" aria-expanded="false" data-mobile-menu-toggle>☰</button>
       </div>
     </header>
 
@@ -48,57 +30,15 @@
     <div class="shell">
       <aside class="sidebar" aria-label="會員中心側欄" data-mobile-menu>
         <section class="sidebar__section">
-          <h2 class="sidebar__title">總覽</h2>
+          <h2 class="sidebar__title">會員中心</h2>
           <div class="sidebar__list">
-            <a class="sidebar__link" href="member-center.html">
-              <span class="sidebar__dot">◎</span>
-              <span>會員首頁</span>
-            </a>
-          </div>
-        </section>
-
-        <section class="sidebar__section">
-          <h2 class="sidebar__title">個人紀錄</h2>
-          <div class="sidebar__list">
-            <a class="sidebar__link is-active" href="serial-history.html">
-              <span class="sidebar__dot">◌</span>
-              <span>序號兌換紀錄</span>
-            </a>
-            <a class="sidebar__link" href="purchase-history.html">
-              <span class="sidebar__dot">◌</span>
-              <span>消費紀錄</span>
-            </a>
-            <a class="sidebar__link" href="#">
-              <span class="sidebar__dot">◌</span>
-              <span>觀看紀錄</span>
-            </a>
-            <a class="sidebar__link" href="#">
-              <span class="sidebar__dot">◌</span>
-              <span>收藏清單</span>
-            </a>
-          </div>
-        </section>
-
-        <section class="sidebar__section">
-          <h2 class="sidebar__title">活動與方案</h2>
-          <div class="sidebar__list">
-            <a class="sidebar__link" href="bonus-points.html">
-              <span class="sidebar__dot">◌</span>
-              <span>紅利集點說明</span>
-            </a>
-            <a class="sidebar__link" href="#">
-              <span class="sidebar__dot">◌</span>
-              <span>會員權益</span>
-            </a>
-          </div>
-        </section>
-
-        <section class="sidebar__section">
-          <h2 class="sidebar__title">設定</h2>
-          <div class="sidebar__list">
-            <a class="sidebar__link" href="#"><span class="sidebar__dot">◌</span><span>帳號設定</span></a>
-            <a class="sidebar__link" href="#"><span class="sidebar__dot">◌</span><span>裝置管理</span></a>
-            <a class="sidebar__link" href="#"><span class="sidebar__dot">◌</span><span>登出</span></a>
+            <a class="sidebar__link" href="member-center.html" data-page-link="member-center"><span class="sidebar__dot"></span><span>會員總覽</span></a>
+            <a class="sidebar__link" href="purchase-history.html" data-page-link="purchase-history"><span class="sidebar__dot"></span><span>消費紀錄</span></a>
+            <a class="sidebar__link" href="serial-history.html" data-page-link="serial-history"><span class="sidebar__dot"></span><span>序號兌換紀錄</span></a>
+            <a class="sidebar__link" href="bonus-points.html" data-page-link="bonus-points"><span class="sidebar__dot"></span><span>紅利集點說明</span></a>
+            <a class="sidebar__link" href="my-account-plan.html" data-page-link="my-account-plan"><span class="sidebar__dot"></span><span>我的帳號與方案</span></a>
+            <a class="sidebar__link" href="refer-friends.html" data-page-link="refer-friends"><span class="sidebar__dot"></span><span>推薦好友</span></a>
+            <a class="sidebar__link" href="device-management.html" data-page-link="device-management"><span class="sidebar__dot"></span><span>裝置管理</span></a>
           </div>
         </section>
       </aside>
@@ -112,191 +52,89 @@
           </div>
         </header>
 
-        <div class="tab-switch" role="tablist" aria-label="序號頁籤">
-          <button class="tab-switch__button is-active" type="button" data-tab-group="serial" data-tab-target="serial-code" aria-selected="true">序號兌換</button>
-          <button class="tab-switch__button" type="button" data-tab-group="serial" data-tab-target="serial-coupon" aria-selected="false">折價券</button>
+        <div class="line-tabs" role="tablist" aria-label="序號切換">
+          <button class="line-tabs__button is-active" type="button" data-tab-group="serial" data-tab-target="serial-code" aria-selected="true">序號兌換</button>
+          <button class="line-tabs__button" type="button" data-tab-group="serial" data-tab-target="serial-coupon" aria-selected="false">折價券</button>
         </div>
 
-        <section class="list-panel" data-tab-panel-group="serial" data-tab-panel="serial-code">
-          <div class="desktop-table table-shell table-shell--serial">
-            <div class="table-head">
-              <div class="table-cell">序號</div>
-              <div class="table-cell">兌換時間</div>
-              <div class="table-cell">活動名稱</div>
-              <div class="table-cell">金額</div>
-              <div class="table-cell">使用時間</div>
-            </div>
-            <div class="table-row">
-              <div class="table-cell">DRW2523A5687F9</div>
-              <div class="table-cell">2023/03/02 16:20</div>
-              <div class="table-cell">首月免費體驗 friDay 影音全站暢看</div>
-              <div class="table-cell">NT$ 0</div>
-              <div class="table-cell">2023/03/02 16:20 ~ 2023/04/01 23:59</div>
-            </div>
-            <div class="table-row">
-              <div class="table-cell">BVK773A1461N4D</div>
-              <div class="table-cell">2023/04/08 18:45</div>
-              <div class="table-cell">全站單片任選 2 部</div>
-              <div class="table-cell">NT$ 159</div>
-              <div class="table-cell">2023/04/08 18:45 ~ 2023/05/08 23:59</div>
-            </div>
-            <div class="table-row">
-              <div class="table-cell">THY902P1167Y54</div>
-              <div class="table-cell">2023/05/16 10:08</div>
-              <div class="table-cell">追劇月租 30 天體驗券</div>
-              <div class="table-cell">NT$ 199</div>
-              <div class="table-cell">2023/05/16 10:08 ~ 2023/06/15 23:59</div>
-            </div>
-            <div class="table-row">
-              <div class="table-cell">QQW420L28Z677A</div>
-              <div class="table-cell">2023/06/21 21:31</div>
-              <div class="table-cell">活動贈送看片券 3 張</div>
-              <div class="table-cell">NT$ 0</div>
-              <div class="table-cell">2023/06/21 21:31 ~ 2023/07/31 23:59</div>
-            </div>
-            <div class="table-row">
-              <div class="table-cell">MNX451S0987J65</div>
-              <div class="table-cell">2023/07/02 09:52</div>
-              <div class="table-cell">加碼看片金 90 元</div>
-              <div class="table-cell">NT$ 90</div>
-              <div class="table-cell">2023/07/02 09:52 ~ 2023/08/02 23:59</div>
+        <section class="page-section" data-tab-panel-group="serial" data-tab-panel="serial-code">
+          <div class="desktop-table">
+            <div class="serial-records">
+              <div class="serial-grid serial-grid--head">
+                <div class="serial-grid__cell">序號</div>
+                <div class="serial-grid__cell">活動名稱</div>
+                <div class="serial-grid__cell">兌換項目</div>
+                <div class="serial-grid__cell">兌換時間</div>
+                <div class="serial-grid__cell">使用期限</div>
+              </div>
+              <div class="serial-grid serial-grid--row"><div class="serial-grid__cell">RWPW357ZLNGYTBM</div><div class="serial-grid__cell">紅利點數_單片任選二</div><div class="serial-grid__cell">迪士尼陪你在家防疫(任選2部)</div><div class="serial-grid__cell">2022/02/08 00:00</div><div class="serial-grid__cell">2022/02/08 00:00 ~ 2022/03/09 23:59</div></div>
+              <div class="serial-grid serial-grid--row"><div class="serial-grid__cell">RWPW357ZLNGYTBM</div><div class="serial-grid__cell">紅利點數_單片任選二</div><div class="serial-grid__cell">迪士尼陪你在家防疫(任選2部)</div><div class="serial-grid__cell">2022/02/08 00:00</div><div class="serial-grid__cell">2022/02/08 00:00 ~ 2022/03/09 23:59</div></div>
+              <div class="serial-grid serial-grid--row"><div class="serial-grid__cell">RWPW357ZLNGYTBM</div><div class="serial-grid__cell">紅利點數_單片任選二</div><div class="serial-grid__cell">迪士尼陪你在家防疫(任選2部)</div><div class="serial-grid__cell">2022/02/08 00:00</div><div class="serial-grid__cell">2022/02/08 00:00 ~ 2022/03/09 23:59</div></div>
+              <div class="serial-grid serial-grid--row"><div class="serial-grid__cell">RWPW357ZLNGYTBM</div><div class="serial-grid__cell">紅利點數_單片任選二</div><div class="serial-grid__cell">迪士尼陪你在家防疫(任選2部)</div><div class="serial-grid__cell">2022/02/08 00:00</div><div class="serial-grid__cell">2022/02/08 00:00 ~ 2022/03/09 23:59</div></div>
+              <div class="serial-grid serial-grid--row"><div class="serial-grid__cell">RWPW357ZLNGYTBM</div><div class="serial-grid__cell">紅利點數_單片任選二</div><div class="serial-grid__cell">迪士尼陪你在家防疫(任選2部)</div><div class="serial-grid__cell">2022/02/08 00:00</div><div class="serial-grid__cell">2022/02/08 00:00 ~ 2022/03/09 23:59</div></div>
+              <div class="serial-grid serial-grid--row"><div class="serial-grid__cell">RWPW357ZLNGYTBM</div><div class="serial-grid__cell">紅利點數_單片任選二</div><div class="serial-grid__cell">迪士尼陪你在家防疫(任選2部)</div><div class="serial-grid__cell">2022/02/08 00:00</div><div class="serial-grid__cell">2022/02/08 00:00 ~ 2022/03/09 23:59</div></div>
+              <div class="serial-grid serial-grid--row"><div class="serial-grid__cell">RWPW357ZLNGYTBM</div><div class="serial-grid__cell">紅利點數_單片任選二</div><div class="serial-grid__cell">迪士尼陪你在家防疫(任選2部)</div><div class="serial-grid__cell">2022/02/08 00:00</div><div class="serial-grid__cell">2022/02/08 00:00 ~ 2022/03/09 23:59</div></div>
+              <div class="serial-grid serial-grid--row"><div class="serial-grid__cell">RWPW357ZLNGYTBM</div><div class="serial-grid__cell">紅利點數_單片任選二</div><div class="serial-grid__cell">迪士尼陪你在家防疫(任選2部)</div><div class="serial-grid__cell">2022/02/08 00:00</div><div class="serial-grid__cell">2022/02/08 00:00 ~ 2022/03/09 23:59</div></div>
+              <div class="serial-grid serial-grid--row"><div class="serial-grid__cell">RWPW357ZLNGYTBM</div><div class="serial-grid__cell">紅利點數_單片任選二</div><div class="serial-grid__cell">迪士尼陪你在家防疫(任選2部)</div><div class="serial-grid__cell">2022/02/08 00:00</div><div class="serial-grid__cell">2022/02/08 00:00 ~ 2022/03/09 23:59</div></div>
+              <div class="serial-grid serial-grid--row"><div class="serial-grid__cell">RWPW357ZLNGYTBM</div><div class="serial-grid__cell">紅利點數_單片任選二</div><div class="serial-grid__cell">迪士尼陪你在家防疫(任選2部)</div><div class="serial-grid__cell">2022/02/08 00:00</div><div class="serial-grid__cell">2022/02/08 00:00 ~ 2022/03/09 23:59</div></div>
             </div>
           </div>
 
           <div class="mobile-list">
             <article class="mobile-card">
-              <div class="mobile-card__body">
-                <div class="mobile-card__grid">
-                  <div class="mobile-card__pair">
-                    <span class="mobile-card__label">序號</span>
-                    <span class="mobile-card__value">DRW2523A5687F9</span>
-                  </div>
-                  <div class="mobile-card__pair">
-                    <span class="mobile-card__label">活動名稱</span>
-                    <span class="mobile-card__value mobile-card__value--strong">首月免費體驗 friDay 影音全站暢看</span>
-                  </div>
-                  <div class="mobile-card__pair">
-                    <span class="mobile-card__label">兌換時間</span>
-                    <span class="mobile-card__value">2023/03/02 16:20</span>
-                  </div>
-                  <div class="mobile-card__pair">
-                    <span class="mobile-card__label">使用時間</span>
-                    <span class="mobile-card__value">2023/03/02 16:20 ~ 2023/04/01 23:59</span>
-                  </div>
-                </div>
-              </div>
-            </article>
-            <article class="mobile-card">
-              <div class="mobile-card__body">
-                <div class="mobile-card__grid">
-                  <div class="mobile-card__pair">
-                    <span class="mobile-card__label">序號</span>
-                    <span class="mobile-card__value">BVK773A1461N4D</span>
-                  </div>
-                  <div class="mobile-card__pair">
-                    <span class="mobile-card__label">活動名稱</span>
-                    <span class="mobile-card__value mobile-card__value--strong">全站單片任選 2 部</span>
-                  </div>
-                  <div class="mobile-card__pair">
-                    <span class="mobile-card__label">金額</span>
-                    <span class="mobile-card__value">NT$ 159</span>
-                  </div>
-                </div>
-              </div>
+              <div class="mobile-card__pair"><span class="mobile-card__label">序號</span><span class="mobile-card__value mobile-card__value--strong">RWPW357ZLNGYTBM</span></div>
+              <div class="mobile-card__pair"><span class="mobile-card__label">活動名稱</span><span class="mobile-card__value">紅利點數_單片任選二</span></div>
+              <div class="mobile-card__pair"><span class="mobile-card__label">兌換項目</span><span class="mobile-card__value">迪士尼陪你在家防疫(任選2部)</span></div>
             </article>
           </div>
         </section>
 
-        <section class="list-panel" data-tab-panel-group="serial" data-tab-panel="serial-coupon" hidden>
-          <div class="desktop-table table-shell table-shell--serial">
-            <div class="table-head">
-              <div class="table-cell">折價券序號</div>
-              <div class="table-cell">兌換時間</div>
-              <div class="table-cell">活動名稱</div>
-              <div class="table-cell">折抵金額</div>
-              <div class="table-cell">狀態</div>
-            </div>
-            <div class="table-row">
-              <div class="table-cell">CPN5532A888</div>
-              <div class="table-cell">2023/07/08 12:00</div>
-              <div class="table-cell">會員限定單片折抵 60 元</div>
-              <div class="table-cell">NT$ 60</div>
-              <div class="table-cell"><span class="table-badge table-badge--primary">可使用</span></div>
-            </div>
-            <div class="table-row">
-              <div class="table-cell">CPN7740C992</div>
-              <div class="table-cell">2023/07/21 14:23</div>
-              <div class="table-cell">月租續扣折抵 100 元</div>
-              <div class="table-cell">NT$ 100</div>
-              <div class="table-cell"><span class="table-badge">已使用</span></div>
-            </div>
-            <div class="table-row">
-              <div class="table-cell">CPN9012B446</div>
-              <div class="table-cell">2023/08/01 09:00</div>
-              <div class="table-cell">影劇館限定看片金</div>
-              <div class="table-cell">NT$ 30</div>
-              <div class="table-cell"><span class="table-badge table-badge--muted">已失效</span></div>
+        <section class="page-section" data-tab-panel-group="serial" data-tab-panel="serial-coupon" hidden>
+          <div class="desktop-table">
+            <div class="serial-records">
+              <div class="serial-grid serial-grid--head">
+                <div class="serial-grid__cell">券號</div>
+                <div class="serial-grid__cell">活動名稱</div>
+                <div class="serial-grid__cell">折抵項目</div>
+                <div class="serial-grid__cell">取得時間</div>
+                <div class="serial-grid__cell">使用期限</div>
+              </div>
+              <div class="serial-grid serial-grid--row"><div class="serial-grid__cell">COUPON20260315</div><div class="serial-grid__cell">月租續約折抵券</div><div class="serial-grid__cell">月租方案折抵 NT$100</div><div class="serial-grid__cell">2022/02/08 00:00</div><div class="serial-grid__cell">2022/02/08 00:00 ~ 2022/03/09 23:59</div></div>
+              <div class="serial-grid serial-grid--row"><div class="serial-grid__cell">COUPON20260316</div><div class="serial-grid__cell">看片優惠券</div><div class="serial-grid__cell">單片租借折抵 NT$30</div><div class="serial-grid__cell">2022/02/08 00:00</div><div class="serial-grid__cell">2022/02/08 00:00 ~ 2022/03/09 23:59</div></div>
+              <div class="serial-grid serial-grid--row"><div class="serial-grid__cell">COUPON20260317</div><div class="serial-grid__cell">看片優惠券</div><div class="serial-grid__cell">單片租借折抵 NT$30</div><div class="serial-grid__cell">2022/02/08 00:00</div><div class="serial-grid__cell">2022/02/08 00:00 ~ 2022/03/09 23:59</div></div>
             </div>
           </div>
 
           <div class="mobile-list">
             <article class="mobile-card">
-              <div class="mobile-card__body">
-                <div class="mobile-card__grid">
-                  <div class="mobile-card__pair">
-                    <span class="mobile-card__label">折價券序號</span>
-                    <span class="mobile-card__value">CPN5532A888</span>
-                  </div>
-                  <div class="mobile-card__pair">
-                    <span class="mobile-card__label">活動名稱</span>
-                    <span class="mobile-card__value mobile-card__value--strong">會員限定單片折抵 60 元</span>
-                  </div>
-                </div>
-              </div>
-              <div class="mobile-card__footer">
-                <span class="table-badge table-badge--primary">可使用</span>
-              </div>
+              <div class="mobile-card__pair"><span class="mobile-card__label">券號</span><span class="mobile-card__value mobile-card__value--strong">COUPON20260315</span></div>
+              <div class="mobile-card__pair"><span class="mobile-card__label">折抵項目</span><span class="mobile-card__value">月租方案折抵 NT$100</span></div>
+              <div class="mobile-card__pair"><span class="mobile-card__label">使用期限</span><span class="mobile-card__value">2022/02/08 00:00 ~ 2022/03/09 23:59</span></div>
             </article>
           </div>
         </section>
 
-        <nav class="pagination" aria-label="分頁">
-          <button class="pagination__button" type="button">←</button>
-          <button class="pagination__button">1</button>
-          <button class="pagination__button is-active">2</button>
-          <button class="pagination__button">3</button>
-          <button class="pagination__button">4</button>
-          <button class="pagination__button">→</button>
-        </nav>
+        <div class="serial-pagination">
+          <button class="serial-pagination__button">-5 ◀</button>
+          <button class="serial-pagination__button">◀</button>
+          <button class="serial-pagination__button is-active">1</button>
+          <button class="serial-pagination__button">2</button>
+          <button class="serial-pagination__button">5</button>
+          <button class="serial-pagination__button">6</button>
+          <button class="serial-pagination__button">…</button>
+          <button class="serial-pagination__button">24</button>
+          <button class="serial-pagination__button">▶</button>
+          <button class="serial-pagination__button">▶ +5</button>
+        </div>
+
+        <footer class="footer">
+          <div class="footer__links">
+            <a href="#">關於服務</a><a href="#">方案說明</a><a href="#">常見問題</a><a href="#">會員服務條款</a><a href="#">隱私條款</a><a href="#">著作權保護</a><a href="#">異業合作</a><a href="#">影片許願池</a><a href="#">下載 APP</a>
+          </div>
+          <div class="footer__copy">Copyright © 2026 friDay影音. All rights reserved.</div>
+        </footer>
       </main>
     </div>
-
-    <footer class="site-footer">
-      <div class="site-footer__wrap">
-        <div class="site-footer__links">
-          <a href="#">關於服務</a>
-          <a href="#">序號兌換</a>
-          <a href="#">方案說明</a>
-          <a href="#">常見問題</a>
-          <a href="#">會員服務條款</a>
-          <a href="#">隱私條款</a>
-          <a href="#">下載 APP</a>
-        </div>
-        <div class="site-footer__divider"></div>
-        <div class="site-footer__social">
-          <span>Follow us</span>
-          <span class="site-footer__social-badge">f</span>
-          <span class="site-footer__social-badge">ig</span>
-          <span class="site-footer__social-badge">yt</span>
-          <span class="site-footer__social-badge">in</span>
-        </div>
-        <div class="site-footer__divider"></div>
-        <div class="site-footer__meta">
-          <span>本頁為依據 Pencil 設計稿完成的靜態切版示意，保留後續串接正式資料與素材的空間。</span>
-          <span>Copyright © friDay 影音</span>
-        </div>
-      </div>
-    </footer>
 
     <script src="script.js"></script>
   </body>

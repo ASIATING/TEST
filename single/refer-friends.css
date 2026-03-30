@@ -1,0 +1,27 @@
+body[data-page="refer-friends"] .page-head {
+  margin-bottom: 22px;
+}
+
+body[data-page="refer-friends"] .referral-wrap {
+  max-width: 660px;
+}
+
+body[data-page="refer-friends"] .referral-banner {
+  position: relative;
+  overflow: hidden;
+}
+
+body[data-page="refer-friends"] .referral-banner::after {
+  content: "";
+  position: absolute;
+  right: -28px;
+  bottom: -20px;
+  width: 200px;
+  height: 92px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.12);
+}
+
+body[data-page="refer-friends"] .referral-summary {
+  margin-top: 56px;
+}

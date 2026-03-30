@@ -1,0 +1,118 @@
+body[data-page="purchase-history"] .page-toolbar {
+  align-items: flex-start;
+  margin-bottom: 16px;
+}
+
+body[data-page="purchase-history"] .page-toolbar__left {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+body[data-page="purchase-history"] .page-toolbar__note {
+  max-width: none;
+}
+
+body[data-page="purchase-history"] .records-header,
+body[data-page="purchase-history"] .record-card__row {
+  grid-template-columns: 112px 1.85fr 1.05fr 0.8fr 0.7fr 0.9fr;
+}
+
+body[data-page="purchase-history"] .record-card {
+  max-width: none;
+  margin-bottom: 10px;
+  border-radius: 10px;
+}
+
+body[data-page="purchase-history"] .record-card__cell {
+  padding: 16px 12px;
+}
+
+body[data-page="purchase-history"] .record-card__actions {
+  gap: 6px;
+}
+
+body[data-page="purchase-history"] .record-card__actions .record-chip {
+  background: transparent;
+}
+
+body[data-page="purchase-history"] .record-card__detail {
+  margin-top: 0;
+  padding: 14px 18px 16px;
+}
+
+body[data-page="purchase-history"] .record-card__detail[hidden] {
+  display: none;
+}
+
+body[data-page="purchase-history"] .record-chip[aria-expanded="true"] {
+  background: rgba(255, 255, 255, 0.12);
+}
+
+body[data-page="purchase-history"] .invoice-modal {
+  width: min(460px, calc(100vw - 32px));
+  padding: 0;
+  border: 0;
+  border-radius: 18px;
+  background: transparent;
+  color: #eef2ff;
+}
+
+body[data-page="purchase-history"] .invoice-modal::backdrop {
+  background: rgba(2, 5, 15, 0.72);
+  backdrop-filter: blur(3px);
+}
+
+body[data-page="purchase-history"] .invoice-modal__card {
+  padding: 22px 22px 18px;
+  border-radius: 18px;
+  background: #131a37;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  box-shadow: 0 28px 60px rgba(0, 0, 0, 0.35);
+}
+
+body[data-page="purchase-history"] .invoice-modal__head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 18px;
+}
+
+body[data-page="purchase-history"] .invoice-modal__title {
+  margin: 0;
+  font-size: 20px;
+}
+
+body[data-page="purchase-history"] .invoice-modal__close {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.08);
+}
+
+body[data-page="purchase-history"] .invoice-modal__body {
+  display: grid;
+  gap: 10px;
+}
+
+body[data-page="purchase-history"] .invoice-modal__row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 12px 14px;
+  border-radius: 10px;
+  background: rgba(255, 255, 255, 0.04);
+  color: #b8c2df;
+  font-size: 13px;
+}
+
+body[data-page="purchase-history"] .invoice-modal__row strong {
+  color: #ffffff;
+  font-weight: 700;
+  text-align: right;
+}

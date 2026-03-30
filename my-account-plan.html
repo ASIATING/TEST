@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>我的帳號與方案</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body class="page-body" data-page="my-account-plan">
+    <header class="topbar">
+      <a class="topbar__brand" href="member-center.html" aria-label="friDay 會員中心">
+        <span class="topbar__brand-fri">fri</span><span class="topbar__brand-y">y</span>
+      </a>
+      <nav class="topbar__nav" aria-label="主導覽">
+        <a href="#">首頁</a><a href="#">電影</a><a href="#">戲劇</a><a href="#">動漫</a><a href="#">綜藝</a><a href="member-center.html" data-nav-key="member">會員中心</a><a href="#">下載 APP</a>
+      </nav>
+      <div class="topbar__actions">
+        <button class="topbar__search" type="button" aria-label="搜尋">⌕</button>
+        <div class="topbar__user">
+          <div class="topbar__avatar"></div>
+          <div class="topbar__meta"><span class="topbar__mail">ting@gmail.com</span><span class="topbar__plan">白金會員</span></div>
+        </div>
+        <a class="pill-button" href="device-management.html">管理裝置</a>
+        <button class="topbar__menu" type="button" aria-label="開啟選單" aria-expanded="false" data-mobile-menu-toggle>☰</button>
+      </div>
+    </header>
+
+    <div class="mobile-drawer-backdrop" data-drawer-backdrop></div>
+
+    <div class="shell">
+      <aside class="sidebar" aria-label="會員中心側欄" data-mobile-menu>
+        <section class="sidebar__section">
+          <h2 class="sidebar__title">會員中心</h2>
+          <div class="sidebar__list">
+            <a class="sidebar__link" href="member-center.html" data-page-link="member-center"><span class="sidebar__dot"></span><span>會員總覽</span></a>
+            <a class="sidebar__link" href="purchase-history.html" data-page-link="purchase-history"><span class="sidebar__dot"></span><span>消費紀錄</span></a>
+            <a class="sidebar__link" href="serial-history.html" data-page-link="serial-history"><span class="sidebar__dot"></span><span>序號兌換紀錄</span></a>
+            <a class="sidebar__link" href="bonus-points.html" data-page-link="bonus-points"><span class="sidebar__dot"></span><span>紅利集點說明</span></a>
+            <a class="sidebar__link" href="my-account-plan.html" data-page-link="my-account-plan"><span class="sidebar__dot"></span><span>我的帳號與方案</span></a>
+            <a class="sidebar__link" href="refer-friends.html" data-page-link="refer-friends"><span class="sidebar__dot"></span><span>推薦好友</span></a>
+            <a class="sidebar__link" href="device-management.html" data-page-link="device-management"><span class="sidebar__dot"></span><span>裝置管理</span></a>
+          </div>
+        </section>
+      </aside>
+
+      <main class="content">
+        <div class="breadcrumb">friDay影音 / 會員中心 / 我的帳號與方案</div>
+
+        <header class="page-header">
+          <div>
+            <h1 class="page-title">我的帳號與方案</h1>
+          </div>
+        </header>
+
+        <section class="account-plan-page">
+          <div>
+            <h2 class="section-rule">帳號資料</h2>
+            <div class="account-note-box">
+              親愛的會員您好，為提升服務品質，會員帳號資訊將與遠傳電信官網方向同步同步，您將能享用更多元的個人資訊管理功能；若有變更資訊需求，請點選【修改個人資訊】與【付款工具維護】，同步登入遠傳電信官方網站，更新您的資料。
+            </div>
+            <div class="account-row-head">
+              <span>帳號</span>
+              <span>功能</span>
+            </div>
+            <div class="account-row-value">
+              <div class="account-row-value__account">ri************@yahoo.com.tw</div>
+              <div class="account-row-value__actions">
+                <button class="outline-button" type="button">修改個人資訊</button>
+                <button class="outline-button" type="button">付款工具維護</button>
+              </div>
+            </div>
+          </div>
+
+          <div>
+            <h2 class="section-rule">我的方案</h2>
+            <div class="plan-carousel">
+              <div class="plan-track">
+                <article class="plan-slide">
+                  <div class="plan-slide__top">
+                    <span class="plan-chip plan-chip--gold">影劇暢看</span>
+                  </div>
+                  <h3 class="plan-slide__title">friDay影音影劇月租暢看</h3>
+                  <div class="plan-slide__action"><button class="ghost-button" type="button">取消方案</button></div>
+                  <div class="plan-slide__meta">使用期限<br />2024.02.22 00:00 - 2024.03.30 00:00</div>
+                </article>
+
+                <article class="plan-slide">
+                  <div class="plan-slide__top">
+                    <span class="plan-chip plan-chip--blue">單次付費</span>
+                  </div>
+                  <h3 class="plan-slide__title">影劇館續租型贈品：<br />「用券」型單片任選 2</h3>
+                  <div class="plan-slide__meta">使用期限<br />2024.02.22 00:00 - 2024.03.30 00:00</div>
+                </article>
+
+                <article class="plan-slide">
+                  <div class="plan-slide__top">
+                    <span class="plan-chip plan-chip--gold">影劇暢看</span>
+                    <button class="plan-slide__menu" type="button" aria-label="更多">⋮</button>
+                  </div>
+                  <h3 class="plan-slide__title">friDay影音影劇月租暢看</h3>
+                  <div class="plan-slide__meta">使用期限<br />2024.02.22 00:00 - 2024.03.30 00:00</div>
+                </article>
+
+                <article class="plan-slide">
+                  <div class="plan-slide__top">
+                    <span class="plan-chip plan-chip--blue">單次付費</span>
+                  </div>
+                  <h3 class="plan-slide__title">影劇館續租型贈品：<br />「用券」型單片任選 2</h3>
+                  <div class="plan-slide__meta">使用期限<br />2024.02.22 00:00 - 2024.03.30 00:00</div>
+                </article>
+              </div>
+              <span class="plan-carousel__arrow" aria-hidden="true">❯</span>
+            </div>
+          </div>
+        </section>
+
+        <footer class="footer">
+          <div class="footer__links">
+            <a href="#">關於服務</a><a href="#">方案說明</a><a href="#">常見問題</a><a href="#">會員服務條款</a><a href="#">隱私條款</a><a href="#">著作權保護</a><a href="#">異業合作</a><a href="#">影片許願池</a><a href="#">下載 APP</a>
+          </div>
+          <div class="footer__copy">Copyright © 2026 friDay影音. All rights reserved.</div>
+        </footer>
+      </main>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>

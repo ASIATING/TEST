@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>會員中心</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="stylesheet" href="member-center.css" />
+  </head>
+  <body class="site-body" data-page="member-center">
+    <header class="topbar">
+      <div class="topbar__group">
+        <button class="topbar__menu" type="button" aria-label="開啟選單" aria-expanded="false" data-menu-toggle>☰</button>
+        <a class="brand" href="member-center.html"><span class="brand__fri">fri</span><span class="brand__day">y</span></a>
+        <nav class="topbar__links" aria-label="主要導覽">
+          <a class="topbar__link" href="#">影劇</a>
+          <a class="topbar__link" href="#">直播</a>
+          <a class="topbar__link" href="#">方案</a>
+          <a class="topbar__link" href="#">免費序號</a>
+          <a class="topbar__link is-active" href="member-center.html">會員中心</a>
+        </nav>
+      </div>
+      <div class="topbar__actions">
+        <a class="topbar__pill" href="bonus-points.html">P 幣 8295</a>
+        <a class="topbar__cta" href="my-account-plan.html">立即開通</a>
+      </div>
+    </header>
+
+    <div class="mobile-backdrop" data-menu-backdrop></div>
+
+    <div class="workspace">
+      <aside class="sidebar" data-menu></aside>
+
+      <main class="main">
+        <section class="member-summary">
+          <div class="member-summary__row">
+            <div class="member-summary__profile">
+              <img class="member-summary__avatar" src="assets/member-avatar.svg" alt="會員頭像" />
+              <div>
+                <div class="member-summary__email">fr***@hotmail.com</div>
+                <div class="member-summary__meta">
+                  <span class="badge badge--vip">VIP</span>
+                  <span class="member-summary__points">8295</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="member-stat">
+              <span class="member-stat__value">99+</span>
+              <span class="member-stat__label">觀看影片紀錄</span>
+            </div>
+            <div class="member-stat">
+              <span class="member-stat__value">99+</span>
+              <span class="member-stat__label">預約紀錄</span>
+            </div>
+            <div class="member-stat">
+              <span class="member-stat__value">99+</span>
+              <span class="member-stat__label">我的收藏</span>
+            </div>
+            <a class="member-cta" href="my-account-plan.html">立即簽到</a>
+          </div>
+        </section>
+
+        <section class="benefit-strip">
+          <div class="benefit-strip__copy">
+            <strong>VIP 尊享</strong>
+            點數兌換、獨享電影數位、優先優惠購票、專屬會員活動
+          </div>
+          <a class="member-summary__button" href="#">會員權益</a>
+        </section>
+
+        <section class="content-block">
+          <div class="section-heading">
+            <h2 class="section-heading__title">觀看紀錄</h2>
+            <a class="section-heading__link" href="#">更多</a>
+          </div>
+
+          <div class="watch-list">
+            <article class="watch-item">
+              <div class="watch-item__poster"><span class="watch-item__play">▶</span></div>
+              <div class="watch-item__title">角落小夥伴電影版：魔法繪本裡的新朋友</div>
+              <div class="watch-item__meta">還剩約 1 時 23 分鐘</div>
+            </article>
+            <article class="watch-item">
+              <div class="watch-item__poster watch-item__poster--run"><span class="watch-item__play">▶</span></div>
+              <div class="watch-item__title">角落小夥伴電影版：魔法繪本裡的新朋友</div>
+              <div class="watch-item__meta">還剩約 1 時 23 分鐘</div>
+            </article>
+            <article class="watch-item">
+              <div class="watch-item__poster watch-item__poster--teal"><span class="watch-item__play">▶</span></div>
+              <div class="watch-item__title">角落小夥伴電影版：魔法繪本裡的新朋友</div>
+              <div class="watch-item__meta">還剩約 1 時 23 分鐘</div>
+            </article>
+            <article class="watch-item">
+              <div class="watch-item__poster watch-item__poster--night"><span class="watch-item__play">▶</span></div>
+              <div class="watch-item__title">角落小夥伴電影版：魔法繪本裡的新朋友</div>
+              <div class="watch-item__meta">還剩約 1 時 23 分鐘</div>
+            </article>
+          </div>
+        </section>
+
+        <section class="content-block">
+          <div class="section-heading">
+            <h2 class="section-heading__title">快捷功能</h2>
+          </div>
+
+          <div class="tool-grid">
+            <a class="tool-card" href="#"><span class="tool-card__icon">◷</span><span><span class="tool-card__eyebrow">個人紀錄</span><span class="tool-card__title">觀看紀錄</span></span></a>
+            <a class="tool-card" href="#"><span class="tool-card__icon">⌁</span><span><span class="tool-card__eyebrow">個人紀錄</span><span class="tool-card__title">收藏清單</span></span></a>
+            <a class="tool-card" href="#"><span class="tool-card__icon">◉</span><span><span class="tool-card__eyebrow">個人紀錄</span><span class="tool-card__title">預約紀錄</span></span></a>
+            <a class="tool-card" href="#"><span class="tool-card__icon">✉</span><span><span class="tool-card__eyebrow">通知相關</span><span class="tool-card__title">訊息中心</span></span></a>
+            <a class="tool-card" href="#"><span class="tool-card__icon">P</span><span><span class="tool-card__eyebrow">訂購相關</span><span class="tool-card__title">任務集點</span></span></a>
+            <a class="tool-card" href="my-account-plan.html"><span class="tool-card__icon">⊞</span><span><span class="tool-card__eyebrow">個人設定</span><span class="tool-card__title">帳號方案</span></span></a>
+            <a class="tool-card" href="device-management.html"><span class="tool-card__icon">⌂</span><span><span class="tool-card__eyebrow">個人設定</span><span class="tool-card__title">共享帳號</span></span></a>
+            <a class="tool-card" href="purchase-history.html"><span class="tool-card__icon">▤</span><span><span class="tool-card__eyebrow">訂購相關</span><span class="tool-card__title">消費紀錄</span></span></a>
+          </div>
+
+          <div class="mobile-function-list" aria-label="手機功能列表">
+            <a class="mobile-function-item" href="#"><span>數位珍藏</span></a>
+            <a class="mobile-function-item" href="#"><span>我的評論</span></a>
+            <a class="mobile-function-item" href="serial-history.html"><span>序號兌換紀錄</span></a>
+            <a class="mobile-function-item" href="#"><span>序號兌換</span></a>
+            <a class="mobile-function-item" href="bonus-points.html"><span>遠傳幣專區</span><span class="sidebar__link-badge">666</span></a>
+            <a class="mobile-function-item" href="refer-friends.html"><span>推薦好友</span></a>
+            <a class="mobile-function-item" href="device-management.html"><span>裝置管理</span></a>
+            <a class="mobile-logout" href="#">登出</a>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>

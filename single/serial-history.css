@@ -1,0 +1,108 @@
+body[data-page="serial-history"] .page-head {
+  margin-bottom: 18px;
+}
+
+body[data-page="serial-history"] .page-description,
+body[data-page="serial-history"] .tab-panel .section-heading {
+  display: none;
+}
+
+body[data-page="serial-history"] .tab-bar {
+  gap: 0;
+  margin-bottom: 18px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+body[data-page="serial-history"] .tab-button {
+  min-height: 44px;
+  padding: 0 18px;
+  border-radius: 0;
+  border: 0;
+  border-bottom: 2px solid transparent;
+  background: transparent;
+  color: #8f9cc0;
+}
+
+body[data-page="serial-history"] .tab-button.is-active {
+  border-color: #26c8ff;
+  background: transparent;
+  color: #26c8ff;
+}
+
+body[data-page="serial-history"] .record-table {
+  display: block;
+  background: transparent;
+  border-radius: 0;
+  overflow: visible;
+}
+
+body[data-page="serial-history"] .record-table__head,
+body[data-page="serial-history"] .record-table__row {
+  grid-template-columns: 1.15fr 1fr 2.15fr 1fr 1.2fr;
+  gap: 0;
+}
+
+body[data-page="serial-history"] .record-table__head {
+  margin-bottom: 8px;
+}
+
+body[data-page="serial-history"] .record-table__head > div {
+  padding: 12px 14px;
+  background: transparent;
+  border: 0;
+  color: #ccd5f3;
+  font-size: 13px;
+}
+
+body[data-page="serial-history"] .record-table__row {
+  margin-top: 8px;
+  border-radius: 10px;
+  overflow: hidden;
+  background: #1b275a;
+}
+
+body[data-page="serial-history"] .record-table__row > div {
+  min-height: 52px;
+  padding: 16px 14px;
+  background: transparent;
+  border-right: 1px solid rgba(255, 255, 255, 0.08);
+  color: #dce3f8;
+  font-size: 13px;
+}
+
+body[data-page="serial-history"] .record-table__row > div:last-child {
+  border-right: 0;
+}
+
+body[data-page="serial-history"] .record-note {
+  margin-top: 18px;
+}
+
+body[data-page="serial-history"] .serial-pagination {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  margin-top: 28px;
+}
+
+body[data-page="serial-history"] .serial-pagination__button {
+  min-width: 30px;
+  height: 30px;
+  padding: 0 10px;
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  border-radius: 4px;
+  background: transparent;
+  color: #aebad7;
+  font-size: 13px;
+}
+
+body[data-page="serial-history"] .serial-pagination__button.is-active {
+  background: #ffffff;
+  border-color: #ffffff;
+  color: #223255;
+}
+
+body[data-page="serial-history"] .serial-pagination__button.is-disabled {
+  opacity: 0.35;
+}

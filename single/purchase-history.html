@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>消費紀錄</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="stylesheet" href="purchase-history.css" />
+  </head>
+  <body class="site-body" data-page="purchase-history">
+    <header class="topbar">
+      <div class="topbar__group">
+        <button class="topbar__menu" type="button" aria-label="開啟選單" aria-expanded="false" data-menu-toggle>☰</button>
+        <a class="brand" href="member-center.html"><span class="brand__fri">fri</span><span class="brand__day">y</span></a>
+        <nav class="topbar__links" aria-label="主要導覽">
+          <a class="topbar__link" href="#">影劇</a>
+          <a class="topbar__link" href="#">直播</a>
+          <a class="topbar__link" href="#">方案</a>
+          <a class="topbar__link" href="#">免費序號</a>
+          <a class="topbar__link is-active" href="member-center.html">會員中心</a>
+        </nav>
+      </div>
+      <div class="topbar__actions">
+        <a class="topbar__pill" href="bonus-points.html">P 幣 8295</a>
+        <a class="topbar__cta" href="my-account-plan.html">立即開通</a>
+      </div>
+    </header>
+
+    <div class="mobile-backdrop" data-menu-backdrop></div>
+
+    <div class="workspace">
+      <aside class="sidebar" data-menu></aside>
+
+      <main class="main">
+        <div class="page-toolbar">
+          <div class="page-toolbar__left">
+            <h1 class="page-title">消費紀錄</h1>
+            <div class="page-toolbar__note">本頁僅示意靜態資料，付款方式與可看片單皆直接寫在 HTML 內。</div>
+          </div>
+          <button class="page-toolbar__button" type="button" data-modal-open="carrier-detail-modal">遠傳帳單明細</button>
+        </div>
+
+        <div class="records-header">
+          <div>扣款時間</div>
+          <div>項目名稱</div>
+          <div>使用期限</div>
+          <div>付款方式</div>
+          <div>金額</div>
+          <div>訂購資訊</div>
+        </div>
+
+        <section class="record-card">
+          <div class="record-card__row">
+            <div class="record-card__cell">2022/02/08<br />01:33</div>
+            <div class="record-card__cell"><div class="record-card__title">影劇館續租型贈品：「用券」型單片任選 2 部</div></div>
+            <div class="record-card__cell">2022/02/08 00:00 ~<br />2022/03/09 23:59</div>
+            <div class="record-card__cell">免費</div>
+            <div class="record-card__cell">NT$ 0</div>
+            <div class="record-card__cell">
+              <div class="record-card__actions">
+                <button class="record-chip" type="button" data-detail-toggle="detail-ticket-1" aria-expanded="false">看片明細</button>
+                <div class="record-subtext">未看集數：0</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="record-card__detail" id="detail-ticket-1" hidden>
+            <div class="record-card__detail-title">看片明細 <span class="record-card__detail-sub">使用期限：2025/11/30 - 2025/12/30</span></div>
+            <div class="record-card__detail-head">
+              <div>兌換時間</div>
+              <div>影片名稱</div>
+              <div>觀看期限</div>
+            </div>
+            <div class="record-card__detail-row">
+              <div>2022/02/08 01:33</div>
+              <div>密弒遊戲 2：勝者危亡</div>
+              <div>2022/02/08 00:00 ~ 2022/03/09 23:59</div>
+            </div>
+            <div class="record-card__detail-row">
+              <div>2022/02/08 01:33</div>
+              <div>惡靈古堡首部曲：拉昆市</div>
+              <div>2022/02/08 00:00 ~ 2022/03/09 23:59</div>
+            </div>
+          </div>
+        </section>
+
+        <section class="record-card">
+          <div class="record-card__row">
+            <div class="record-card__cell">2022/02/08<br />01:33</div>
+            <div class="record-card__cell"><div class="record-card__title">friDay影音影劇月租暢看一常客方案</div></div>
+            <div class="record-card__cell">2022/02/08 00:00 ~<br />2022/03/09 23:59</div>
+            <div class="record-card__cell">遠傳 friDay 聯名卡</div>
+            <div class="record-card__cell">NT$ 159</div>
+            <div class="record-card__cell">
+              <div class="record-card__actions">
+                <button class="record-chip" type="button" data-modal-open="invoice-modal-1">發票明細</button>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="record-card">
+          <div class="record-card__row">
+            <div class="record-card__cell">2022/02/08<br />01:33</div>
+            <div class="record-card__cell"><div class="record-card__title">單片租借</div></div>
+            <div class="record-card__cell">2022/02/08 00:00 ~<br />2022/03/09 23:59</div>
+            <div class="record-card__cell">遠傳 friDay 聯名卡</div>
+            <div class="record-card__cell">NT$ 9,995</div>
+            <div class="record-card__cell">
+              <div class="record-card__actions">
+                <button class="record-chip" type="button" data-modal-open="invoice-modal-2">發票明細</button>
+                <button class="record-chip" type="button" data-detail-toggle="detail-ticket-2" aria-expanded="false">看片明細</button>
+                <div class="record-subtext">未看集數：1</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="record-card__detail" id="detail-ticket-2" hidden>
+            <div class="record-card__detail-title">看片明細 <span class="record-card__detail-sub">使用期限：2025/11/30 - 2025/12/30</span></div>
+            <div class="record-card__detail-head">
+              <div>兌換時間</div>
+              <div>影片名稱</div>
+              <div>觀看期限</div>
+            </div>
+            <div class="record-card__detail-row">
+              <div>2022/02/08 01:33</div>
+              <div>月球隕落</div>
+              <div>2022/02/08 00:00 ~ 2022/03/09 23:59</div>
+            </div>
+          </div>
+        </section>
+
+        <section class="record-card">
+          <div class="record-card__row">
+            <div class="record-card__cell">2022/02/08<br />01:33</div>
+            <div class="record-card__cell"><div class="record-card__title">影劇館續租型贈品：「用券」型單片任選 2 部</div></div>
+            <div class="record-card__cell">2022/02/08 00:00 ~<br />2022/03/09 23:59</div>
+            <div class="record-card__cell">免費</div>
+            <div class="record-card__cell">NT$ 0</div>
+            <div class="record-card__cell">
+              <div class="record-card__actions">
+                <button class="record-chip" type="button" data-detail-toggle="detail-ticket-3" aria-expanded="false">看片明細</button>
+                <div class="record-subtext">未看集數：2</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="record-card__detail" id="detail-ticket-3" hidden>
+            <div class="record-card__detail-title">看片明細 <span class="record-card__detail-sub">使用期限：2025/11/30 - 2025/12/30</span></div>
+            <div class="record-card__detail-head">
+              <div>兌換時間</div>
+              <div>影片名稱</div>
+              <div>觀看期限</div>
+            </div>
+            <div class="record-card__detail-row">
+              <div>2022/02/08 01:33</div>
+              <div>秘境探險</div>
+              <div>2022/02/08 00:00 ~ 2022/03/09 23:59</div>
+            </div>
+            <div class="record-card__detail-row">
+              <div>2022/02/08 01:33</div>
+              <div>蜘蛛人：無家日</div>
+              <div>2022/02/08 00:00 ~ 2022/03/09 23:59</div>
+            </div>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <dialog class="invoice-modal" id="carrier-detail-modal">
+      <div class="invoice-modal__card">
+        <div class="invoice-modal__head">
+          <h2 class="invoice-modal__title">遠傳帳單明細</h2>
+          <button class="invoice-modal__close" type="button" data-modal-close>✕</button>
+        </div>
+        <div class="invoice-modal__body">
+          <div class="invoice-modal__row"><span>帳單月份</span><strong>2022/02</strong></div>
+          <div class="invoice-modal__row"><span>門號</span><strong>09xx-xxx-123</strong></div>
+          <div class="invoice-modal__row"><span>項目</span><strong>friDay 影音月租方案</strong></div>
+          <div class="invoice-modal__row"><span>金額</span><strong>NT$ 159</strong></div>
+        </div>
+      </div>
+    </dialog>
+
+    <dialog class="invoice-modal" id="invoice-modal-1">
+      <div class="invoice-modal__card">
+        <div class="invoice-modal__head">
+          <h2 class="invoice-modal__title">發票明細</h2>
+          <button class="invoice-modal__close" type="button" data-modal-close>✕</button>
+        </div>
+        <div class="invoice-modal__body">
+          <div class="invoice-modal__row"><span>發票號碼</span><strong>AB-12345678</strong></div>
+          <div class="invoice-modal__row"><span>開立日期</span><strong>2022/02/08</strong></div>
+          <div class="invoice-modal__row"><span>品項</span><strong>friDay影音影劇月租暢看一常客方案</strong></div>
+          <div class="invoice-modal__row"><span>金額</span><strong>NT$ 159</strong></div>
+        </div>
+      </div>
+    </dialog>
+
+    <dialog class="invoice-modal" id="invoice-modal-2">
+      <div class="invoice-modal__card">
+        <div class="invoice-modal__head">
+          <h2 class="invoice-modal__title">發票明細</h2>
+          <button class="invoice-modal__close" type="button" data-modal-close>✕</button>
+        </div>
+        <div class="invoice-modal__body">
+          <div class="invoice-modal__row"><span>發票號碼</span><strong>CD-87654321</strong></div>
+          <div class="invoice-modal__row"><span>開立日期</span><strong>2022/02/08</strong></div>
+          <div class="invoice-modal__row"><span>品項</span><strong>單片租借</strong></div>
+          <div class="invoice-modal__row"><span>金額</span><strong>NT$ 9,995</strong></div>
+        </div>
+      </div>
+    </dialog>
+
+    <script src="script.js"></script>
+  </body>
+</html>

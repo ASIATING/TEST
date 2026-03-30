@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>推薦好友</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="stylesheet" href="refer-friends.css" />
+  </head>
+  <body class="site-body" data-page="refer-friends">
+    <header class="topbar">
+      <div class="topbar__group">
+        <button class="topbar__menu" type="button" aria-label="開啟選單" aria-expanded="false" data-menu-toggle>☰</button>
+        <a class="brand" href="member-center.html"><span class="brand__fri">fri</span><span class="brand__day">y</span></a>
+        <nav class="topbar__links" aria-label="主要導覽">
+          <a class="topbar__link" href="#">影劇</a>
+          <a class="topbar__link" href="#">直播</a>
+          <a class="topbar__link" href="#">方案</a>
+          <a class="topbar__link" href="#">免費序號</a>
+          <a class="topbar__link is-active" href="member-center.html">會員中心</a>
+        </nav>
+      </div>
+      <div class="topbar__actions">
+        <a class="topbar__pill" href="bonus-points.html">P 幣 8295</a>
+        <a class="topbar__cta" href="my-account-plan.html">立即開通</a>
+      </div>
+    </header>
+
+    <div class="mobile-backdrop" data-menu-backdrop></div>
+
+    <div class="workspace">
+      <aside class="sidebar" data-menu></aside>
+
+      <main class="main">
+        <div class="page-head">
+          <div class="page-head__row">
+            <div><h1 class="page-title">推薦好友</h1></div>
+          </div>
+        </div>
+
+        <section class="referral-wrap">
+          <div class="referral-banner">
+            <div class="referral-banner__title">推薦好友送單片券 回饋無上限</div>
+          </div>
+
+          <div class="referral-code-panel">
+            <div class="referral-code-panel__label">您的推薦碼</div>
+            <div class="referral-code-panel__value">
+              <span id="referral-code">a1s2d3f4g5</span>
+              <button class="referral-copy-button" type="button" data-copy-target="referral-code" data-copy-default="複製推薦碼" data-copy-done="已複製" aria-label="複製推薦碼">複製推薦碼</button>
+            </div>
+          </div>
+
+          <a class="referral-primary" href="#">立即邀請好友</a>
+
+          <p class="referral-text">邀請好友使用您的推薦碼於 friDay 影音官網購買任一方案，即可獲得優惠！</p>
+
+          <div class="referral-bullets">
+            <div class="referral-bullet">
+              <strong>您的獲得</strong>
+              <span>每成功推薦 1 名好友，送 2 張單片券，推薦越多拿越多，回饋無上限。</span>
+            </div>
+            <div class="referral-bullet">
+              <strong>您的朋友可獲得</strong>
+              <span>20 天免費體驗天數 1 次，每帳號限領 1 次，完成開通後立即生效。</span>
+            </div>
+          </div>
+
+          <a class="referral-more" href="#">想了解更多？前往常見問答</a>
+
+          <div class="referral-summary">您目前已成功邀請 209 位好友｜獲得單片券 209 張＋999 天體驗天數優惠</div>
+        </section>
+      </main>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
